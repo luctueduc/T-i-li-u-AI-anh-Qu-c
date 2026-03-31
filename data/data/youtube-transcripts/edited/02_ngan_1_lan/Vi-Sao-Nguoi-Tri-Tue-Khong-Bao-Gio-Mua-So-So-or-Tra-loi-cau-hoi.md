@@ -1,0 +1,51 @@
+---
+title: "Vì Sao Người Trí Tuệ Không Bao Giờ Mua Sổ Số?"
+author: "Trần Việt Quân"
+source: "https://www.youtube.com/watch?v=3kBw181aE68"
+category: "Chánh Kiến"
+topics: ["3 Gốc", "Trúng số", "Nghiệp", "Tham Sân Si", "Dạy con"]
+---
+
+## Lời Nguyền Trúng Số Và Sự Suy Yếu Nội Lực
+
+Tin tức là người mua vé số nằm ở tam giác màu đỏ. Đó là tham, sân, si và tâm tham gia đúng không? Tâm tham vận hành nhiều rồi, điểm hẹn họ mua trúng vé số đấy. Cái đồng tiền đấy lại là yếu tố bên ngoài. Hãy cho tôi biết, yếu tố bên ngoài mà yếu tố bên trong của họ mạnh hay yếu? Yếu tố bên trong họ yếu là nội lực đang nằm ở dưới đáy. Tại sao? Vì không có đạo đức, trí tuệ, nghị lực thì tham sân si mới có điều kiện để mạnh như vậy. Họ bị lệ thuộc vào yếu tố bên ngoài. Nội lực yếu hơn yếu tố bên ngoài thì sẽ bị yếu tố bên ngoài nó nghiền nát mình đi.
+
+Tức là họ có tiền thì họ sẽ tiêu xài hoang phí, ăn chơi vậy bạn ơi. Rồi sau một vài năm ăn chơi vậy bà hoặc tiêu xài hoang phí thì điều gì xảy ra? Nếu bạn em có nhiều tiền, xài hoang phí khoảng 3-5 năm thì điều gì xảy ra? Ăn chơi rồi chắc táng rồi, tiêu xài lung tung, điều gì xảy ra? Đầu tiên là tiền nó sẽ giảm thì là đương nhiên rồi. Mối quan hệ và sức khỏe, sức khỏe với con cái đánh gì? Nó có một cái rất là quan trọng đó là thói quen xấu bắt đầu nên nhiễm. Bảo ghi lại em bên anh: thói quen là một dạng nghiệp. Thói quen lập đi lập lại nó gọi là tích lũy nghiệp. Thói quen xấu mà hai, ba thì bắt đầu tàn phá hết tiền này, ăn chơi trác táng, bắt đầu cạn tiền dần. Mà thói quen xấu còn nguyên thì lúc này điều gì xảy ra? Tiền thì không còn, nếu mà thói quen xấu thì còn nguyên thì điều gì xảy ra? Các bạn còn muốn sống đâu? Một ngày quen tiêu 100 triệu rồi mà lúc này trong ví chẳng còn đồng nào, điều gì xảy ra? Trẻ thơ ngày thì tới lúc này thì bắt đầu họ nổi sinh tâm hay mất thì bắt đầu sẽ dẫn tới những kịch tình huống như là trộn cốp, hoặc là chiếm đoạt tài sản để mờ tìm được cái số tiền đó, hoặc là tiếp tục con đường là mua vé số để được cầu may trúng số.
+
+Các xác suất mà đi ăn cướp thành công là thấp ở đúng không? Có trình độ đâu mà đi ăn cướp. Cái thằng đi ăn cướp nó phải thông minh chứ, thằng điên khớp là trí tuệ cộng với tâm tham để xinh xinh ăn cướp. Ăn khớp giỏi còn ăn cướp giờ tao không tính ăn cơm giờ nó cướp được hai vụ vì thằng khác đánh chết thì không tính đâu, đó đồ bỏ tính nha. Nên ăn cướp cũng phải có. Vậy em ăn cướp được. Còn mua vé số cầu may lần 2 thì xác suất xác định cho bằng không.
+
+Mà các bạn để ý này: hành động thì nó quyết định số phận. Suy nghĩ nhé, nó dẫn đến hành động. Hành động nó sinh ra cái kết quả. Lập đi lập lại nó sinh ra cái số phận của mình. Có một người thói hư tật xấu nhiều thì chết giặt sẹo dọc đường là bình thường thả. Cần có có tiền? Chỉ cần có mối thói hư tật xấu thôi, tiền nhiều tiền ít không quan trọng đúng không? Cho bạn kinh nghiệm đi: chỉ cần sống với thói hư tật xấu quá nhiều, còn tiền nhiều tiền ít không quan trọng. Còn tiền vận chết như thường. Những thói hư tật xấu nó tàn phá toàn bộ chúng ta mày nha.
+
+Nên mình chỉ cần nhìn họ có trúng 1 tỷ đi, chắc nó họ chưa xài hoang phí bị bạn bè dụ dỗ rủ đầu tư chỗ này, đầu tư trước khi hoạt, đầu tư đến đâu là thôi đây, vì có trí tuệ đâu mà đầu tư.
+
+## Hiện Tượng "Lời Nguyền" Trúng Số
+
+Nên cái lời nguyền trúng số, các bạn lên Google các bạn sợ: hiện tượng Lời Nguyền trúng số, enter một cái ra hàng chục bài đã đăng toàn những người trúng số hàng trăm triệu đô chết hết, chết như rạ các bạn. 70 cho đến 90 phần trăm là những người đã chết sau 3 năm. Ở đây là con số tụi nó thống kê đấy, vì nó thống kê được nhiều quá nên nó gọi là trúng số là bị dính lời nguyền.
+
+Chả có lời nguyền gì hết. Lời nguyền ở đây là gì? Lời nguyền ở đây là tham sân si không biết sửa đúng không? Lời nguyền ở đây là mình đầy tham sân si mà mình có biết sửa? Tự nhiên một cục tiền to quá nó rơi vào đầu mình, rất là mình chết thôi.
+
+Cho nên các bạn mà để con mình nhiều tham sân si, cho nó vài căn biệt thự là các bạn giết đấy. Đã cố đi cày thật nhiều khô rồi lấy cái tài sản vài chục tỷ để lại cho đứa con là boss cổ, nó chết đấy. Cho sự trưởng thành của nó không nằm ở ba căn biệt thự. Sự trưởng thành của nó nằm ở đạo đức, trí tuệ, nghị lực, không dính gì đến ba căn biệt thự cả.
+
+Hiểu được cái này thì các bạn mới thoát được cái kiếp đi cày để nuôi con, kiếp đi cày để để ít tài sản cho con. Bỏ đi, không cần. Hãy tìm cách trao cho con sự trưởng thành. Mà muốn trao cho con sự trưởng thành trên nền tảng 3 Gốc thì mình đầy Tham Sân Si có sao được không? Còn lâu mới chào được. Các bạn phải sửa mình, phải thay đổi mình để mình có 3 Gốc thì mình mới trao cho con mình được. Mình phải xây dựng môi trường có tam bảo mình mới trao con bình tưởng. Suốt ngày đi làm ăn ăn nhậu, nói khách, nói điêu, lừa đảo nhau đòi dạy con nên người xây thế nào được?
+
+Nên các bạn hiểu cái này nhá: dạy con, dạy nhân viên và dậy mình giống nhau y chang, chả khác gì. Bạn nào mà hiểu hay nhé, các bạn sẽ thấy này rồi con này đây, mình này đây, dễ nhân viên ở cùng một công thức. Thì bạn đó bắt đầu hiểu gốc rễ của vấn đề để công thức chung là nó xài chung cho mọi tình huống. Mà những công thức đó rất ít trên thế gian này, rất ít. Cái công thức đó đắp mọc ra thành tình huống với hàng nghìn tình huống hỏi hoài không hết, nhưng nắm được công thức rồi tự giải thích toàn bộ các tình huống sao ạ.
+
+Các doanh nghiệp có phát triển trên nền tảng 3 Gốc này được anh? Quá tốt trên sao được không? Quá tốt luôn. Doanh nghiệp chúng ta mới chỉ đi cái vỏ thôi, kiến thức mới kỹ năng thôi mà đã hãy, doanh nghiệp đã thành công rồi. Các bạn đi vô cái lõi này thì nó còn bền vững gì nữa. Bên đây là một công thức các bạn áp dụng cho mọi loại hình tổ chức, từ gia đình, cá nhân cho đến doanh nghiệp làm được hết, trường học cho đến doanh nghiệp xã hội làm được luôn. Thế mới gọi là lời dạy của bậc giác ngộ chứ, thế mới gọi là lời dạy của một cái bị phạt chứ. Chứ họ không phải là lời dạy của một tiến sĩ, giáo sư nhá.
+
+## Giải Đáp Thắc Mắc Về Hôn Nhân
+
+Rồi câu cá của em là mấy câu? Bạn nào chưa có chồng em giải câu 2 đây: lấy chồng giàu mà dốt anh rất nghèo và giỏi em để làm gì? Câu thứ ba rồi cho làm hai câu luôn: lấy người yêu mình hay lấy người mình yêu? Thì em không lấy lại hết. Các bạn tiến huy không bắt đầu tỉ lệ và băng lên rồi đấy. Chưa học lớp này nguy hiểm lắm đấy nha. Thực rất là người yêu mình với loài người mình yêu là nó bị dính cái nồng tham. Nhiều khi là khi mà người mình yêu thì mình bắt đầu là chính mắt rồi, cầu cạnh rồi. Hay muốn còn người mày yêu mình thì cũng tương tự. Nên nếu mà cho em chọn giữa người mình yêu với người yêu mình thì em sẽ không chọn người nào để lấy hết. Mọi em sẽ lấy Như anh hùng tí tiến trình tìm kiếm hoặc là xây dựng các quan hệ với em tâm đắc thế kia mai tầng nào sẽ gặp gió.
+
+Tóm lại là nói yêu mình hay mình yêu nó không quan trọng đúng không? Mà quan trọng nó có đồng điệu về môi trường sống và đồng điệu về cái tâm thức bên trong được càng nhiều thì càng tốt. Em gửi trong cái khó trình tiếp xúc nhau thì nó khởi sinh tình cảm, lúc đó lấy sau ý bạn này hay đấy. Nhưng bà này phân tích vậy tốt nên chưa có bán lưu ý này: khởi điểm của yêu nhau là tham nhau, 99 phần trăm là như thế. Vậy chúng ta vẫn chấp nhận cái giai đoạn tham nhau đó. Nhưng đấy là giai đoạn 1, thường 3 tháng, 6 tháng, 1 năm đầu gọi là giai đoạn tham nhau. Kết thúc có xe đoàn thăm nhau thì nó dịch chuyển sang các giai đoạn tìm hiểu nhau và tôn trọng nhau. Cái giai đoạn tìm hiểu, tôn trọng và chân thành với nhau nó khởi xanh thì lúc đó mình nên cưới. Và nó phải khởi xanh đủ lâu, phải sang 12 tháng. Cưới ngay chưa được, nhiều khi khỏe 25 rồi phải tìm hiểu cả gia đình hai họ, xếp hai họ lối sống như thế nào, mình về gia đình nhà người ta mình sống được hay không, suy xét cho nó kín kẽ rồi lúc đó quyết định cưới chưa muộn.
+
+Tức là giai đoạn 1 nằm ở tam giác màu đỏ: mình yêu nó hãy nói yêu mình, mình tham nói đó, tham mình là màu đỏ thì chưa cưới. Phải chuyển sang giai đoạn màu xanh 1-2 năm rồi mới lên cưới. Mà nếu chuyển sang giai đoạn màu xanh cầu mỗi đi thêm một loài hoa thiền nữa là càng ngon. Đi được một chục khóa thiền là quyết định thôi, không cưới nữa càng ngon ạ.
+
+Anh nói thế thôi chứ các bạn không cưới khó lắm, vì nghiệp quá khứ nó vận hành. Những nghiệp quá khứ cộng nghiệp hiện tại sinh ra tương lai. Nhiều quá khứ chúng ta đã có vô lượng chúng ta lấy nhau rồi thì đời này các bạn không thoát được đâu, nó phải lập lại à nhé. Nó luân hồi mà. Nhưng mỗi một lần chúng ta có một cái bài học để chúng ta tiến bộ một tí.
+
+Tóm lại là em cũng không chốt thằng nào hết. Bạn này mặt không chốt ai hết như vậy chứ gặp vẫn đổ như thường. Mặt này nhá, ông vẫn còn ham hố nhiều lắm đấy chị ạ. Chứ đâu phải ghép khuôn mặt tỉnh bơ như không, nó khác. Mặt này đâu có tỉnh bơ được.
+
+Anh đúng không có người yêu chưa? Chưa có người yêu. Có người mến chưa? Không biết luôn. Hỏi thật: năm nay em bao nhiêu tuổi? 24 tuổi. Và không biết có người mến? Không biết có người yêu? Vậy là con nói chung thực với chính mình không? Tại vì em mới chuyển từ Đà Nẵng và Sài Gòn thôi, là mấy cái mối quan hệ ở Đà Nẵng chị bạn bè bình thường. Con còn vô đây cũng chưa quen ai nhiều hết. Cái hồi ở Đà Nẵng là có quen ai hồi đại học không? Dạ có. Có thể nay không comment bên ai không đấy? Các bạn thấy phụ nữ phức tạp nên không? Phải hỏi kỹ như thế mới xác nhận là có. Con hỏi chung chung là no hết trời ơi. Nên các bạn hãy tuyệt chiêu của các bài hát là con gái nói có là không, mà nói không là có. Tuyệt chiêu đấy. Cái ông mà sáng tác bài đó rất tí nhá.
+
+Vì thế các anh chàng đến mến đã đi đâu và về đâu rồi? Thì bạn báo giới thiệu em tới lớp này vậy? Anh chàng có khuôn không hơn gì ngon cái gì nữa? Anh chàng đã trước khi lùa em vào rọ là lùa đến lớp này trước, hơi bị khôn đấy nha. Vậy em cứ tiếp tục bình thường. Mình ở mấy màu xanh lúc nào cái sự hiểu và thương nó xuất hiện thế, quyết định đủ sâu sắc thì cưới, còn không đủ thì thôi, mới trở thành người bạn. Những người bạn tốt. Và tốt phải nằm bên ba gốc. Bạn xấu nó làm bên bất động. Cuộc đời càng nhiều bạn tốt thì đời nó cả im thế thôi.
+
+Dạ, một là từ bạn tốt nó khởi sinh tình cảm thì lấy nhau, không phải xinh thì cứ giữ bản tôn, chả vấn đề gì. Chúc mừng em bác 24 tuổi vẫn còn non lắm nha. Đi về đâu hỡi em chưa biết được đâu.

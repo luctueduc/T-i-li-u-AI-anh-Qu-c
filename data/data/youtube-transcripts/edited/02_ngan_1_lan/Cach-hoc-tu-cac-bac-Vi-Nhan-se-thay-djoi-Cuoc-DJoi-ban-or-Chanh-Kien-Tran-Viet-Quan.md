@@ -1,0 +1,83 @@
+---
+title: "Cách học từ các bậc Vĩ Nhân sẽ thay đổi Cuộc Đời bạn | Chánh Kiến - Trần Việt Quân"
+author: "Trần Việt Quân"
+source: "https://www.youtube.com/watch?v=J-fRClZGghI"
+category: "Chánh Kiến"
+topics: ["Vĩ nhân", "Hình mẫu", "Động lực", "Rèn luyện", "Tấm gương thành công"]
+---
+
+## Giới thiệu
+
+Xin chào tất cả anh chị có mặt trong ngày hôm nay. Xin chào ban tổ chức. Hôm nay chúng ta có một buổi chia sẻ nhỏ về vĩ nhân, liên quan đến những bậc tiền bối đi trước chúng ta và thậm chí một số tấm gương thành công ngay trong đời sống. Chủ đề là "Cách học từ vĩ nhân". Tức là mình lấy những tấm gương xưa và học gì từ họ. Đâu là cách học rất quan trọng để một ngày chúng ta mang vĩ nhân về nhà.
+
+Ông Osho, một trong những triết gia nổi tiếng gần nhất, nhà tư tưởng, tâm linh học, viết rất nhiều sách và bài hay. Ông có một quyển gọi là "Trò chuyện cùng vĩ nhân". Ngày xưa tôi không hiểu được khái niệm này. Mình chỉ có khái niệm đọc sách thôi, chứ làm gì có khái niệm trò chuyện cùng vĩ nhân.
+
+Nhưng khi đọc những tấm gương xưa nhiều quá, các bạn sẽ phát hiện ra một điều: chúng ta có xu hướng tâm sự được với họ, thấu hiểu được cuộc đời của họ. Và chúng ta có xu hướng tuyệt vời này: bắt chước một số tính cách mà mình cảm thấy thích. Tức là chúng ta có xu hướng làm theo những tố chất, đặc tính, đặc điểm của họ để rồi nó khởi lên những khát khao, đam mê tiềm ẩn bên trong.
+
+Ngày xưa tôi không biết được vấn đề này, nhưng về sau trong kinh điển Đức Phật cũng ghi rất rõ, chính là tiến trình "súc sinh, thọ sinh, ái". Nhưng cái này không phải theo kiểu chìm đắm khổ đau, mà ở đây nó chính là một cách niềm yêu, một tình thương yêu, một sự khát khao hướng đến những điều tốt đẹp hơn, hướng đến sự phát triển bản thân.
+
+## Tại sao phải học từ vĩ nhân?
+
+Hôm nay, với kinh nghiệm trải nghiệm của bản thân tôi, và với kinh nghiệm mà chúng tôi đang có từ đội ngũ làm sách, làm giáo trình giáo án cho hệ thống giáo dục Tuệ Đức, giáo án cho Viện Đào Tạo Bách Khoa, chúng tôi thấy những bài học từ vĩ nhân, từ tiền nhân tích lũy để lại rất hay và nó mang chất tinh hoa đậm đặc.
+
+Chúng ta khóc nhật tinh hoa ở đâu đó nó lâu lắm, nhưng các bạn lấy ra từ cuộc đời của các vĩ nhân thì nó dày đặc, đậm đặc những điều hay lẽ phải, đậm đặc chất tinh hoa. Chúng ta chỉ cần mang được một phần điều hay lẽ phải, một phần tinh hoa của vĩ nhân về đến nhà của mình, kết quả trong đầu của mình, tôi gọi là trong tế bào của mình, một phần trăm thôi, các bạn đã trở thành những người xuất sắc. Ít nhất là xuất sắc nhất cái khu vực đó, nhất địa phương hoặc nhất tổ chức.
+
+Các bạn tưởng tượng: các bạn chỉ cần phát minh sáng tạo bằng 1/10 ông Edison, bằng một phần trăm ông Edison thì các bạn đã có hàng chục phát minh được thế giới công nhận. Ông Edison có khoảng 2.000 phát minh. Các bạn lấy một phần trăm thôi, lấy hai chục cái, được cả thế giới công nhận thì có phải các bạn nổi tiếng nhất cái tỉnh đó, thậm chí nổi tiếng nhất Việt Nam.
+
+Rất nhiều bạn thắc mắc là trong những buổi giảng và trong những tấm gương, tôi hay lấy ví dụ. Tại sao tôi ít lấy ví dụ là người bên cạnh, ông hàng xóm, bác xích lô, thuốc độc rồi bà bán trà đá tốt bụng? Tại sao tôi được biết lấy ví dụ chỉ lấy tấm gương là ba mình, mẹ mình? Tôi cũng rất kỹ lấy ví dụ mà hầu hết tôi đều lấy các vĩ nhân, anh hùng. Vì một lý do là các bạn chỉ cần bằng một phần trăm, các bạn noi gương họ chỉ cần bằng một phần trăm, các bạn đã trở nên xuất sắc rồi.
+
+Còn đương nhiên trong gia đình của các bạn, các bạn là con. "Con hơn cha là nhà có phúc". Chúng ta sinh ở thế hệ sau mà chúng ta không có sự vươn lên, không có sự thừa hưởng, không có sự vươn lên vượt qua thế hệ đi trước thì lỗi thuộc về chúng ta. Khi con hơn cha thì nhà mới có phúc. Chứ còn con mà ngu hơn cha thì nhà đó tai họa, rõ ràng tai họa rồi. Cháu lại ngu hơn nữa thế là năm đời nhà đó tiêu luôn, dốt quá. Nên chúng ta để ý là con hơn cha là điều hết sức bình thường.
+
+Nên khi chúng ta lấy hình mẫu để học hỏi, tại sao không lấy những hình mẫu đủ lớn, lấy những tấm gương đủ lớn, mà lại đi lấy hình mẫu, tấm gương nó cứ nho nhỏ bên cạnh đó? Đây là quan điểm của riêng thôi, còn các bạn được quyền lấy những hình mẫu tấm gương bên cạnh mình, không sao cả. Và cách chúng ta mang vĩ nhân về nhà.
+
+## Hình mẫu định hướng cuộc đời
+
+Chúng ta nhìn lại một đứa trẻ từ nhỏ nó lớn lên. Tại sao hồi còn nhỏ thì đối với con trai, 90% là thích chơi siêu nhân? Tại sao thích xe tăng, thích cầu bò, thích một bộ đồ siêu nhân, thích đấu gươm, đấu kiếm? Và nó lớn lên một chút, tuổi teen thì nó thích chơi game gì? Game đánh trận. Và đó là lý do vì sao các hãng game online làm cho thế hệ trẻ bây giờ bị nghiện game là bị toàn game đánh trận. Chứ còn game mà kiểu mặc quần mặc áo cho nó đẹp, bôi hồng hồng đỏ má, son má phấn rồi đánh tóc đánh lông mày thì nữ thích, mấy cô nữ chứ mấy anh chàng không chơi được game đó quá 5 phút. Anh chàng nào chơi quá 5 phút là anh chàng đó có vấn đề.
+
+Tại sao lại có những hình mẫu này? Và kể cả là nữ, kể là một bé gái vẫn có những hình mẫu này nhưng nó mờ nhạt hơn thôi, nó sẽ là những hình mẫu khác.
+
+Và tại sao dù chúng ta có lớn tuổi rồi, ba mấy, bốn mươi rồi, nhưng khi chúng ta gặp khó khăn nhất, cùng đường thì xu hướng chúng ta đi đến đâu? Các bạn ba mươi mấy, bốn mươi tuổi, hoàn cảnh gia đình gãy đổ, các bạn có tiền nhưng trong lòng đau khổ đến cùng cực, các bạn đi tìm ai? Các bạn đi tìm ai để tâm sự? Các bạn kinh nghiệm đi chưa chắc đã nói chuyện được với bạn bè đâu, chắc nó được với cả ba mẹ nó. Một là các bạn phải tìm chuyên gia tâm lý. Khi các bạn đi lên chùa, các bạn tâm sự với ai? Nếu chùa đó có vị sư phụ, trụ trì giỏi thì các bạn tâm sự với sư phụ. Còn nếu không thì các bạn tâm sự với ai? Tâm sự với mẹ Quán Thế Âm Bồ Tát, Phật Quan Thế Âm Bồ Tát. Các bạn tâm sự với Đức Phật, những bức tượng thôi. Các bạn quỳ xuống, khấp một cây nhang rồi các bạn tâm sự trong não mình thôi.
+
+Những bạn nào ở bên Thiên Chúa giáo, Tin Lành, Kitô giáo thì các bạn khó khăn cùng cực, các bạn tâm sự với Chúa, tâm sự với cha đạo. Nhưng các bạn nhìn sâu vào đi: Ai cũng có hình mẫu. Chẳng ai không có hình mẫu cả. Ai cũng phải có một hình mẫu nào đó đủ lớn để chúng ta nương tựa. Một hình mẫu đủ cao, đủ lớn để định hướng cuộc đời chúng ta biết đi về hướng nào.
+
+Là một nhà khoa học vẫn phải có hình mẫu. Là một cầu thủ đá bóng cũng phải có hình mẫu. Là một diễn viên, người mẫu cũng phải có hình mẫu. Bất cứ một ai trên thế giới này đều có hình mẫu. Dù các bạn là một bậc Minh Triết thời nhỏ, các bạn vẫn có hình mẫu.
+
+Và chúng ta tinh ý quan sát thế này, chúng ta sẽ nhận ra được là: Người nào mà mất hình mẫu, hoặc là hình mẫu méo mó, hình mẫu mờ nhạt, hoặc là hình mẫu méo mó thì người đó lớn lên nhân cách phát triển làm méo mó theo. Các bạn chọn một hình mẫu méo mó thì nhân cách mình méo theo. Chọn một hình mẫu mờ nhạt thì nhân cách mình mờ nhạt theo. Và không có hình mẫu thì nhân cách của mình đi lung tung, xu hướng tính cách của mình nó cũng đâm xiên lung tung, chẳng biết mình đi đâu và về đâu.
+
+Nên hình mẫu từng giai đoạn của tuổi trẻ là vô cùng quan trọng, cực kỳ quan trọng, nó giúp chúng ta định hướng cuộc đời này. Nên từ nhỏ đến lớn, hầu hết đối với người nam, hình mẫu là siêu nhân. Rồi lớn lên một chút thì chúng ta lấy ai? Tấm gương thành công. Đâu là những tấm gương thành công? Những bạn nào đi vào lĩnh vực nghiên cứu, trở thành những kỹ sư, những bác sĩ thì các bạn lại lấy hình mẫu là những nhà khoa học nổi tiếng trong các lĩnh vực mình lạc.
+
+Những bạn nào mà cá tính mạnh, bên trong nó mạnh mẽ sẵn, thích đương đầu với khó khăn trở ngại sẵn, thì hình mẫu sẽ liên quan đến những anh hùng, những tấm gương anh hùng, những vị anh hùng từ xưa đến nay. Và những đứa trẻ đó rất thích đọc những câu chuyện anh hùng. Ví dụ như rất thích đọc Anh Hùng Xạ Điêu của Kim Dung, Thần Điêu Đại Hiệp, Tam Quốc Chí, Thủy Hử, Hán Sở Tranh Hùng. Ở những câu chuyện nó miêu tả về những anh hùng ca từ hàng trăm năm, hàng nghìn năm rồi. Chúng ta đọc những tấm anh hùng ca đó, những tấm gương anh hùng đó, tại sao chúng ta lại thích? Chúng nó có giải thích được bản chất là gì? Nó kích hoạt những hạt giống tiềm ẩn bên trong các bạn.
+
+Bên trong của các bạn ở đây yếu đuối, đầy nhát sợ, các bạn sẽ không thích đọc Thần Điêu Đại Hiệp, các bạn sẽ không thích đọc Tam Quốc Chí, các bạn sẽ không thích đọc Thủy Hử, các bạn sẽ không thích đọc các tấm gương vượt khó. Khó quá nên không phải là mình.
+
+Tại sao các bạn lại thích đọc các tấm gương vượt khó? Thì trong lòng các bạn có một vài hạt giống đó nó mạnh. Cái hạt giống thích thức nó phải mạnh một chút thì các bạn đọc những tấm gương vượt khó, các bạn sẽ vô cùng hoan hỷ, ứng. Các bạn là những người đam mê ở những tố chất trước đây nó có sẵn tiềm ẩn bên trong mình. Các bạn đọc những tấm gương các nhà khoa học, các bạn mê. Bạn đọc từ sáng cho đến tối, rồi dấm dứa dứt rồi lại đọc từ tối đến sáng. Họ mẹ không biết chui một góc nào đó, bật cái đèn dầu lên. Bảo không có đèn dầu thì sao? Lén góc nào có cái ánh đèn le lói của hàng xóm, cái bóng đèn đường, các bạn trôi ra đó là xong.
+
+## Các tấm gương vĩ nhân và bài học
+
+### Bà nội - tấm gương gần gũi
+Cái thời của mẹ tôi, mấy đứa nhà tôi hay gọi là bà Nội. Thì bà nội là một tấm gương vô cùng lớn về nghị lực. Vì cái thời của bà đi học, bà làm ở những gia đình, mặc dù cũng là người nhà thôi, nhưng không được cho đi học. Và bà giấu và âm thầm, bà cứ lén đi học. Vì bà giấu, bà đi học nên buổi tối bà phải học lén. Buổi tối này không dám thắp đèn. Các bạn biết bà thắp đèn bằng cái gì? Bằng cái gì mà các cụ ngày xưa đã sử dụng rất nhiều: đom đóm. Các bạn lấy cái vỏ quả trứng gà màu trắng, bắt khoảng năm sáu con đom đóm thả vào rồi dán lại, lấy tờ giấy dán. Thế là con đom đóm nó cứ ở bên trong, nó bò, nó ở bên trong nó sáng cái đuôi. Con đom đóm đó mà cái đít con đó sáng thì lấy cái ánh sáng le lói để mà đọc sách được. Bao nhiêu năm ăn học như thế.
+
+Chúng ta mới thấy cái điều kiện ăn học của chúng ta bây giờ cũng chả đáng gì cả. Chúng ta cứ than thở là "ồ tôi khó khăn lắm, không có thời gian, tôi không có điều kiện". Chúng ta có điều kiện gấp 1.000 lần ông cha chúng ta. Chẳng qua chúng ta lười trắng đổ lỗi cho anh.
+
+### Mạc Đĩnh Chi và sự kiên trì
+Ngày xưa cụ Mạc Đĩnh Chi cố đọc sách và cụ buồn ngủ quá. Cụ chống cơn buồn ngủ bằng gì? Các bạn biết cụ chống lại cơn buồn ngủ cho... Các bạn biết người ngày xưa là nam cũng để tóc dài đúng không? Chứ không cắt ngắn như bây giờ. Cắt ngắn bây giờ là vô lễ. Cái tóc là góc con người, không được tự ý cắt. Răng cũng không tự ý đánh răng đâu. Ngày xưa không được đánh răng, răng ngày xưa là phải nhai trầu. Nhai trầu nó sạch sẵn luôn rồi, nó có hơi hôi nhưng nó sạch.
+
+Thì cụ Mạc Đĩnh Chi là lấy cái sợi dây chun, buộc cái búi tóc của mình treo lên trần nhà, thòng xuống. Treo cái búi tóc của mình lên trên trần nhà để cái cổ lúc nào cũng thẳng lưng. Nên tôi đoán là cụ Mạc Đĩnh Chi sau này ra làm quan không ngủ được, học nhiều nhưng không vẹo lưng, bị treo tóc luôn, chiến trận gồng có nào được. Thế là mỗi một lần mà buồn ngủ quá, lúc học bài buồn ngủ quá, đầu nó gục xuống, cái đầu nó gục xuống cà thì sợi dây chun ở bên nó giật lên làm cho tỉnh. Đấy hay đấy là tuyệt chiêu của cụ Mạc Đĩnh Chi. Các bạn học được chiêu đó chứ? Đó hai mẹ hay tôi chưa xài. Chưa đọc cụ ngưng, tôi xài những chiêu khác tương tự nhẹ hơn.
+
+### Bài học từ phim ảnh và sự bắt chước
+Ngày xưa mà khi tôi học, tôi có phải đặt ra những lời thề kiểu như vậy. Thì mình có quyết tâm, mình học được buổi sáng dậy sớm. Tôi là cái thằng học đến 2 giờ sáng, rạng mình thường mà nhiều khi 5 giờ hơn nữa dậy nữa. Dậy tập một lúc rồi còn phải đến trường dạy học nữa. Thấy buồn ngủ ghê lắm các bạn. Thì làm thế nào để vượt qua cơn buồn ngủ lúc 5 giờ hơn? Tính giờ ngày ngủ có hai thứ mấy ba tiếng, cái giai đoạn tuổi trẻ.
+
+Thì là tôi không bắt chước của Mạc Đĩnh Chi là treo tóc ở trên trần nhà, mà tôi bắt chước cái bộ phim của Thành Long. Là Thành Long miêu tả là một cụm, một vị sư phụ Lê Thành Long, thì nó có cái máng xối với chảy nước, nó cứ nhỏ nước à. Thì khi nó đầy cái số nước là coi như là gà gáy sáng, 4 giờ sáng mà nó đầy số nước đổ xuống. Nước đầy thì tự động với số nước nó lạnh nó đổ xuống cái máng. Xong thì cái máng nó rất là mỏng chảy vào đúng chỗ phải đang nằm ngủ. Thế là mình phải lộn ra khỏi chỗ mình đang nằm ngủ, bây giờ nhón gót mình phải nhảy xuống, còn không lát nữa cả cái giường bị cả số nước nó tướng. Và thế là tỉnh cách chưa? Nói là chưa gọi, Thành Long tôi xem xong các bạn thì nó tôi cứ thích quá áp dụng với chiêu khác. Nhà mình ở thành phố làm sao có chưa đó được từ để một cái số nước bên cạnh giường ngủ? Tân ném khó khăn. Mặt vào sẵn trong bên cạnh cái số nước, cứ để một ly nước trà đặc pha từ đêm hôm trước, một ly trà rất đặc. Sẵn nó cứ để cái đồng hồ báo thức quen thiệt là to, cái đồng hồ Trung Quốc lên đó, tôi để cách đó hai mét. Như vậy là mình muốn từ lúc năm giờ mà nó với anh chuông, mình muốn thò tay ra bấm nó đâu có với được hai mét mà chỗ thả tay ra được. Thế là mình phải nghiêng người mình bước xuống giường. Khi người bước xuống giường thì phải thò tay bên cạnh là cái xô nước, cái khăn mặt đã ném sẵn rồi, thò tay lấy vứt luôn cái khăn mặt ướt vào mặt. Tức là không có được một số nước tạt vào mặt thì thôi, lấy khăn mặt ướt vào mặt ngay tại chỗ. Rất là mát, một cái thì nó tỉnh đúng không? Nó tỉnh. Nhưng mà mỗi một tí nữa ăn thua gì? Nó tỉnh rồi lát nữa nhiều khi mình tắt chuông, xào mày lên giường đi ngủ tiếp. Thì sao? Thì lúc đó lấy nước trà xanh uống. Uống hơn một ly nước trà đặc vào mồm, đắng hết mực. Trong một cái rửa mặt làn giữa hai trong ra tắt chuông thì lên giường cũng không ngủ được. Thế là buổi sáng dậy vận động tập một lúc rồi đi đến trường vậy.
+
+Thì như vậy các bạn mới sử dụng một ngày được khoảng 19-20 tiếng. 20 tiếng mỗi ngày đấy. Còn không là thức ăn với ngủ không hết giờ này. Phải tính toán đấy, dễ đoạn thời thanh niên. Tức là mình xem phim rồi mình đọc sách, mình xem các tấm gương xưa họ rèn luyện như thế nào để rồi bánh bắt chước những cái chiêu thức hay. Mình copy những cái tuyệt chiêu của nhà hằng.
+
+### Động lực từ những câu chuyện vượt khó
+Nên cái thần tượng, hình mẫu trong giới trẻ và chúng ta copy những tấm gương thành công. Chúng ta học hỏi theo những tấm gương thành công. Chúng ta học hỏi theo những nhà khoa học nổi tiếng họ rèn luyện kiểu gì, họ nghiên cứu toán kiểu gì, nghiên cứu lý tưởng gì, họ trăn trở với từng công tắc thiểu sự. Rồi chúng ta học hỏi những với những tấm gương anh hùng, những tấm gương hi sinh vì đất nước, những vị anh hùng mà trọng nghĩa chứ không trọng lợi, lợi ích đặt trước mặt họ cười khẩy. Họ làm việc vì nghĩa khí, vì lòng tốt, vì lẽ phải, họ không làm việc vì tiền. Thì nhờ những tấm gương đó ngày xưa tôi đọc rồi, để rồi nó thay đổi nhân cách của chúng, thay đổi mà lúc nào không hay.
+
+Động lực từ những câu chuyện vượt khó thì ở đây các bạn mà đọc những câu chuyện vượt khó thì Lincoln là một cây. Ông Lincoln vượt khó ghê lắm cơ mà. Ông Lincoln chưa bao giờ được đến trường vậy mà về sau trở thành một luật sư nổi tiếng, rồi về sau trở thành tổng thống danh bạ, một trong những tổng thống vĩ đại nhất nước Mỹ. Được chưa bao giờ được đến trường. Nhất em, khu vực của ông ta ở không có trường học. Phải tự học toàn bộ. Và mỗi một lần đi mượn sách, các bạn em phải chèo thuyền 10km để đi mượn sách. Không phải như chúng ta bây giờ có sách thì không thành lập đâu, cứ iPhone, iPad mà nước thôi rồi nát cuộc đời hết. Chơi ai phát nhiều thì nát cuộc đời.
+
+Rồi chúng ta nhìn vào cái tấm gương giống như Phạm Ngũ Lão. Tại sao 17 tuổi mà văn võ song toàn? Tại sao cái giáo đâm xuyên qua đùi, 17 tuổi không thèm nhúc nhích? Nghị lực ở đâu, ý chí ở đâu mà một ngọn giáo đâm xuyên qua đùi, máu chảy ròng ròng mà không nhúc nhích? Chỉ để làm gì? Chỉ để ngăn đoàn quân của Trần Hưng Đạo để được mọi cách gặp được tướng quân. Muốn ra làm tướng thì hãy gặp Tướng Quân. Tướng Quân hiểu mình, cất nhắc mình thế là xong, khỏi đi lòng vòng.
+
+Thì chúng ta nhìn vào đó chúng ta mới thấy ai trả mình rèn luyện không biết bao nhiêu năm trời vậy chứ. Mình đang ngồi mà cái thằng nào vớ đâm cái gì xuyên vào đùi, chắc mình có nhảy dựng lên mắt toàn thấy giờ. Nhìn vào đó mình mới thấy mình chẳng là đinh gì. Mình không phải là cái rốn của vũ trụ đâu. Để rồi thành công một tí, học giỏi một tí, kiếm tiền kiếm bạc hơn người ta được một tí, chức vụ to hơn người ta được một tí mà rồi cái mặt nó vang lên như vậy là nhiên.
+
+Và các tấm gương xưa các bạn có một năng lực đặc biệt là soi láng. Nó trở thành một động lực đấy, động lực để sửa mình, động lực để vượt qua những khó khăn.

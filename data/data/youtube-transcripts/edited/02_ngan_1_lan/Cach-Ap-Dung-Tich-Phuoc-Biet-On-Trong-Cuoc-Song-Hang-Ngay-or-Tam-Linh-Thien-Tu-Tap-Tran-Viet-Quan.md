@@ -1,0 +1,61 @@
+---
+title: "Cách Áp Dụng Tích Phước, Biết Ơn Trong Cuộc Sống Hằng Ngày"
+author: "Trần Việt Quân"
+source: "https://www.youtube.com/watch?v=jpRhlNuaZIw"
+category: "Tâm Linh"
+topics: ["Lòng Biết Ơn", "Tích Phước", "Thiền", "Vipassana"]
+---
+
+## Lòng Biết Ơn và Tích Phước
+
+Khi ban tổ chức xem có câu hỏi nào không? Tôi thấy vừa nãy có một câu hỏi rất hay: "Làm thế nào để áp dụng việc tích phước, phân biệt biết ơn trong cuộc sống hàng ngày để tạo ra khuôn mẫu tốt hơn và hiệu quả hơn?"
+
+Về lòng biết ơn, chúng ta hiểu rằng để có lòng biết ơn đối với cuộc sống thì cần bỏ đi cái tôi. Chỉ cần chúng ta bỏ cái tôi, chúng ta sẽ thấy biết ơn đối với mọi thứ. Rất nhiều người sinh ra và cho rằng mọi thứ là hiển nhiên, họ có quyền được đòi hỏi người khác phải phục vụ họ. Họ cho rằng cái tôi của mình cao hơn người khác, thì khi đó họ sẽ không thể biết ơn. Một người đã đòi hỏi người khác thì không bao giờ biết ơn người khác.
+
+Nhưng nếu một người cảm thấy rằng, ngay cả việc không khí mà chúng ta đang hít thở, rất nhiều người nghĩ đó là tự nhiên, nhưng thực tế nó không phải tự nhiên. Hai năm nay chúng ta biết rằng không khí chúng ta hít thở quý giá đến nhường nào, khi mà nhiều nơi trên thế giới ô nhiễm. Chúng ta đang được thưởng thức, được ban cho từ không khí, nhiệt độ, ánh sáng, đất đai, môi trường sống, từ những người xuất hiện xung quanh. Cho dù là những người đang gây hại cho mình, thì mình cũng phải biết ơn họ vì họ đang gánh nghiệp thay mình. Họ xuất hiện để làm giảm bớt nghiệp của mình đi.
+
+Tất cả mọi thứ đều đặc biệt và là cơ hội. Mọi thứ đều là tốt nếu chúng ta có cái nhìn đúng đắn về cuộc sống của mình. Điều đầu tiên là chúng ta bỏ cái tôi.
+
+Thứ hai là làm thế nào để tạo phước? Trước đây tôi nói đến cực và nghe nó khô khan lắm, nhưng tôi thấy rằng nó có cái gì đó đáng giá. Có một điều tôi tự hỏi: tại sao cái này nó cần thiết? Tôi thấy rằng giá trị không đến từ việc thưởng thức, mà nó đến từ hạnh phúc. Hạnh phúc đến từ đâu?
+
+Tôi đặt ra câu hỏi và trăn trở nhiều năm. Nhiều người nói hạnh phúc và niềm vui, hay nói "Tôi sẽ cảm thấy hạnh phúc khi tôi có điều này, tôi sẽ cảm thấy hạnh phúc khi tôi thành công, khi tôi có vợ đẹp, khi tôi có xe hơi, nhà cửa". Nhưng hình như nó không đúng. Hạnh phúc không phải là một cảm xúc. Hạnh phúc thực tế không phải là cảm xúc. Vì sao? Có một cách dùng từ tương tự, đó là việc người ta nói "Hạnh tinh tấn", "Hạnh phúc", "Cần hạnh". Tất cả những thứ mà bắt đầu bằng chữ "Hạnh" lúc đó nó không phải là cảm xúc, mà nó là một cái gì đó thật sự.
+
+Thế thì hạnh phúc cũng không thể là cảm xúc được. Vậy "hạnh" là gì? Lúc đó tôi bắt đầu chui vào phân tích ngôn từ. Tôi thấy việc "hạnh" là gì? Hóa ra "hạnh" là "hạt". "Hạnh" chỉ đơn giản là khách hàng cũ của "hạt" thôi. Lúc này tôi bắt đầu nghĩ đến khái niệm "phúc". Tôi bảo, "phúc" là một năng lượng vô hình mỗi người có được, để từ đó chuyển hóa thành những thứ khác.
+
+Thế thì hạnh phúc là gì? Là "hạnh" của "phúc" mà "phúc" thì khi nào mình có được? Mình chỉ có thể có phúc khi mà mình đã tạo ra một thứ gì đó có giá trị, có ý nghĩa cho xã hội, cho thế giới xung quanh mà thôi. Nếu như mình không tạo ra được cái gì đó mang lại giá trị cho thế giới xung quanh, thì mình chưa được phúc, chưa có được hạnh phúc.
+
+Như vậy, hạnh phúc là hạt giống của phúc. Hạt giống hạnh phúc là gì? Theo tôi, đây là quan điểm cá nhân, đó là việc thực hiện một hành động tạo ra giá trị cho một thực thể nào đó thuộc thế giới xung quanh, và chúng ta khi đó mới sẵn có được phúc.
+
+Vậy câu hỏi là làm thế nào để có thể tích phước? Nó rất đơn giản. Mỗi một ngày tỉnh dậy, mình hãy đặt câu hỏi: "Hôm nay tôi có thể giúp được cho ai ở xung quanh tôi? Tôi có thể giúp được cháu cái gì cũng được, cho ai đó". Và mình xúc tiến, thực hiện các việc đó. Khi mình giúp được thực sự xong, thì coi như trong ngày hôm đó mình sẽ có được một ký túc xá, hay là một ít phúc. Dĩ nhiên là giúp đỡ thì không phải là giúp người ta gây hại. Có một người bảo: "Hôm nay tôi sẽ đạt mục tiêu, tôi sẽ đi sát hại 10 người". Bạn bảo việc tôi sẽ đi, tôi sẽ giúp những người này, tôi ra tay sát hại hộ cháu họ. Nó không tiếp duyệt được. Chúng ta phải làm một việc gì đó tạo ra giá trị cho thế giới xung quanh.
+
+Khi chúng ta tạo ra được giá trị như vậy, thì bên ngoài đi làm cũng thấy được là, ai đó được mình giúp đấy thì người ta sẽ phải trả cho mình một khoản tiền. Nhưng thực tế ở đây là có một thứ vô hình, không phải là tiền, nó sẽ được trả cho chúng ta ngay lập tức, dù chúng ta có nhận được tiền hay không. Đấy là hạnh phúc, là phúc mà chúng ta sẽ nhận về được.
+
+Giả sử bạn ra bên ngoài, bạn giúp cho một bà cụ đi qua đường. Bà cụ đâu có trả tiền bạn đâu. Nhưng bà cụ sẽ trả lại cho các bạn một cái là lời cảm ơn. Cái đấy nó cũng là phúc. Bất cứ hành động nào mà bạn có thể tạo ra giá trị cho cuộc sống của người khác, cho thế giới xung quanh, thì chúng ta đã bắt đầu đẹp, là chúng ta đã có tích được một ít phúc.
+
+Năm 2009, tôi nhận diện ra được bài học đó. Tiếp cuộc sống của mình nó đi đến cùng cực khổ. Khoảng 3 năm trời, tôi chả giúp được ai cả. Tôi chỉ làm cho người ta tiếp theo cái thứ gì đó bàn là tôi bị mượn tiền, hay mang phiền toái đến cho họ. Tôi không mang được niềm vui, nụ cười đến cho họ, hay không giúp cho họ đồng tính thì trả. Cho nên đến một lúc nào đó nó bị cạn kiệt. Năm 2009 thì mình nhận ra cái điều đó, và khi bắt đầu đẹp mà chia sẻ rất nhiều, hay là gặp gỡ và giúp cho người khác thay đổi, thì đó là một trong số định quá trình đào tạo và việc hút thuốc.
+
+Tùy theo năng lực sở trường của mỗi người: có người giỏi về công nghệ, có người giỏi về tâm lý, có người giỏi về cái này cái kia. Chúng ta tận dụng sở trường của mình và dùng cái đó làm giá trị để trao đi. Đấy là quá trình chúng ta đang tích phước.
+
+## Thiền và Phát Triển Tâm Thức
+
+Có một câu hỏi nữa là: "Em rất mong muốn được tham gia khóa thiền Vipassana Sơn La, nhưng bản thân luôn an toàn khi cảm thấy gia đình, cụ thể là chồng, chưa thấu hiểu và sẵn sàng cho em ngắt kết nối 5 đến 10 ngày đi thiền. Hiện em vẫn chỉ hành thiền ít hơi sáng tối và cuối tuần, cảm thấy có chút ít an lạc và được phát triển chánh niệm. Em xin thầy cho lời khuyên trong giai đoạn này, có thể tham gia thiền Vipassana Sơn La không? Em nên làm gì để phát triển hơn với tâm thức và định hướng để có thể thuyết phục được gia đình, nhà chồng?"
+
+Nếu muốn phát triển thiền Vipassana thì nó có hai mảnh khá lớn. Tuy là một, nhưng nó nghiêng về định, một cái lắng nghe nguyện niệm. Chúng ta đi thiền mà nó nghiêng về tọa thì phần định nó mạnh hơn. Còn nếu chúng ta đi thiền hành, rất là chúng ta dùng tự oai nghi đi đứng nằm ngồi, thì nó nhiên bị niệm nhiều hơn. Anh chị nào học lớp 9 kiến hay thì sẽ hình dung cái này kỹ hơn, vì trong lớp chứng kiến hay tôi có hướng dẫn rất kỹ trên nền tảng lý thuyết cơ bản.
+
+Các bạn khi đi học thiền thì phải nắm được tấm bản đồ của thiền. Để sau này mình đi thì mình hình dung được thời tiết lạc, ông thầy này ông dạy ở chi nhánh này không phải kia, ông dạy ở nhánh kia thì mình đều hình dung được và mình không thấy các ông thầy chống cháy nhau. Rất nhiều bạn đi học thiền thầy nọ thầy kia, hai ba thầy xong về loạn cào cào mà chả biết chỗ nào. Đúng vì lý do chúng ta không có tấm bản đồ. Không có tấm bản đồ thì có ông bảo đi đường này, có ông bỏ đi đường kia, ông nào bảo cũng đúng hết. Nếu chúng ta thực hành đúng lộ trình đó thì vẫn đến đích, nhưng nó còn có một cái kẹp này là căng cơ của chúng ta, tức là nghiệp lực của chúng ta nhiều đời có phù hợp với phương pháp ông nó chỉ giấy không, lại là bài bản khác.
+
+Tại sao có những cái bảng thì học toán dễ như trở bàn tay, mà có những bạn thì đại học ngoại ngữ dễ như trở bàn tay? Toán đối với các bạn là một cực hình, nhưng ngoại ngữ thì học rất nhanh. Có những bạn học đàn, học nhạc lại dễ như trở bàn tay. Cái này nó gọi là nghiệp lực quá khứ. Khi các bạn đi học thiền cũng thế, các bạn cũng phải suy xét lại cái nghiệp lực quá khứ. Quá khứ nó chính là sở trường của mình. Khi mà nó thích lý đủ lâu, nó phải là sở trường của mình. Phải xem sở trường của mình nó phù hợp với pháp môn nào, với phương pháp nào.
+
+Có nhiều bạn đi học Môn của ngài Goenka rất phù hợp, nhưng có những bạn đi không phù hợp, đi 5 năm chả có tác dụng bao nhiêu cả. Đi 5 năm ngồi thiền thì rất tốt, đụng ra ngoài đường, đụng ngoài chợ cái này giận lại, đổi sang lên thấy món đồ hay lại mua một đống mua về dư vào đống sách, và tâm ham nó cứ vậy hành khi mình đi shopping, chứ mặc dù đã đi thiền 5 năm rồi. Thì kết là chúng ta không phù hợp pháp môn, không phù hợp phương pháp. Thì chúng ta phải đổi. Chúng ta phải đổi. Toán không phù hợp chúng ta đổi sang lý, có vấn đề gì đâu? Lúc này chúng ta phải đổi. Tức là các bạn phải trải nghiệm vài vị thầy khác nhau, ba bốn vị thầy khác nhau, và các bạn phải tự đúc kết lại cuộc đời của mình là nó phù hợp với vị thầy nào để mình theo.
+
+Như kinh nghiệm của tôi là trong vòng 7-8 năm, tôi đi tôi học được khoảng 10-15 vị thầy. Các vị nổi tiếng ở Myanmar tôi học rất hiểu, rồi các vị ở Việt Nam tôi cũng học khá nhiều. Thì tôi mới nhận ra một điều là mình có thể uyển chuyển giữa các vị được. Ví dụ, các bạn có thể áp dụng toán vào tình huống này, và lý vào tình huống kia, hóa vào tình huống nọ. Một cái ly nước này nặng bao nhiêu kg? Cái chữ kilôgam nó là lý, nhưng hỏi đó là bao nhiêu là các con số thì nó là toán, và ly nước này có độc hay không độc thì nó là hóa. Các bạn hãy dùng như vậy.
+
+Chúng ta phải áp dụng rất uyển chuyển. Nên khi các bạn hiểu được tấm bản đồ của hàng thiên á thì các bạn đi học, các bạn sẽ không còn bị kẹt giữa các vị thầy nữa. Vì mỗi một người thầy có một giá trị riêng cho cuộc đời của chúng ta. Nên các bạn cứ chịu khó đọc và chịu khó tiếp thu từng cái tinh hoa của các vị thầy, rồi các bạn phải đối chiếu với nhau, tập ứng dụng để rồi cuối cùng đúc kết ra là: à, trường hợp này thì xài cái này, trường hợp kia thì xài cái kia.
+
+Các bạn đi giữa ngã tư đèn xanh đèn đỏ đúng không? Một chiếc xe nó bấm còi mà cái beat gái không thể nào mà các bạn mà đòi nhập định được, không khái niệm được đúng không? Lúc này các bạn chỉ cần quay trở về nhìn cái tâm của mình tích tắc cho một giây thôi, là các bạn phải xoay cái tâm ra ngoài nhìn đường lên chỉ tích tắc một cái, là chúng ta vẫn thực quản lý cái đường để chúng ta đi chứ không, nó câu mình chết sao? Nhưng mình vẫn phải xử lý được cái tâm của mình khi nó bấm còi cho các bạn. Các bạn giật mình, các bạn các bạn nhã sướng rồi các bạn chết? Nên lúc đó nó có hai cái tâm vận hành: một cái tâm là quay trở về chăm sóc lại cái tâm của mình cho nó bình tĩnh, và một cái tâm quan sát đã lại quay trở ra, nó quan sát hiện tượng sự vật bên ngoài để nó nhận định cho nó đúng. Thì cái này nó là ứng dụng của thiền.
+
+Các bạn phản ứng dụng được nó trong đời sống thì nó mới có giá trị. Còn thiền tu gắt cứ kiệu từ nhà lên núi 10, 20 năm, 30 năm rồi cạo đầu biến thành một cái ông nào trên núi luôn, thì trường hợp đó tôi không có kinh nghiệm vì tôi chưa làm được cái điều đấy. Còn ứng dụng trong đời sống thì tôi có khá nhiều kinh nghiệm.
+
+Các bạn hãy nắm thật chắc hai khái niệm: thế nào là chánh niệm và thế nào là chánh định. Để đạt được cái chữ "chánh" thì nó hơi khó, đặc biệt cái chữ "chánh" mặt tuyệt đối hóa chân đế rất khó. Thì chúng ta có thể nắm mà thế nào là khái niệm về niệm (tâm quan sát) và thế nào là khái niệm về định (năng lực của sự tập trung). Trước hết nắm chắc hai yếu tố này và chưa phản ứng dụng trong đời sống, trong đi đứng nằm ngồi. Ngồi mới chỉ là một phương pháp, không còn đi, đứng, còn nằm, rồi còn ăn, còn uống trà, và nghe, cả chúng ta ngồi nói chuyện như thế này. Mình có quản lý được tâm của mình không? Quản lý được lời nói của mình không? Quản lý được cái mắt của mình có bị mở to ra ngạc nhiên rồi? Họ nói một câu gì đó, mình có mắt của mình có trợn lên, mình có giật mình không? Mình có quản lý được không?
+
+Tất cả những cái đó là ứng dụng của thiền. Để các bạn thấy cuộc sống của mình nó thành hơi hơn, bình an hơn, thì cái đó là hiểu. Thiền online tôi thấy rất nhiều bạn, các bạn cứ chịu khó xem rất nhiều các thầy bây giờ đang dạy online. Các sư thầy cứ chịu khó thiền Vipassana online. Thiền Vipassana qua Zoom các bạn cũng chỉ rõ lên Google, lên Facebook hỏi đi là ra hết.

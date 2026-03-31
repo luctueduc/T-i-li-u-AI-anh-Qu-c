@@ -1,0 +1,3634 @@
+{
+  "summary": {
+    "total_files": 455,
+    "outdated": 255,
+    "no_dates": 130,
+    "multi_version_slugs": 9,
+    "high_noise": 9,
+    "recommended_remove": 257
+  },
+  "outdated": [
+    {
+      "file": "course/chanhkienchuyensau.md",
+      "years": [
+        2019
+      ],
+      "words": 4621
+    },
+    {
+      "file": "course/day-con-nen-nguoi.md",
+      "years": [
+        2019
+      ],
+      "words": 996
+    },
+    {
+      "file": "course/dcdaibang.md",
+      "years": [
+        2019
+      ],
+      "words": 515
+    },
+    {
+      "file": "course/ldcmon.md",
+      "years": [
+        2019
+      ],
+      "words": 790
+    },
+    {
+      "file": "event/chuahuequang.md",
+      "years": [
+        2019
+      ],
+      "words": 1158
+    },
+    {
+      "file": "uncategorized/bo-tranh-duc-phat-trong-long-em.md",
+      "years": [
+        2019
+      ],
+      "words": 244
+    },
+    {
+      "file": "uncategorized/bo-tranh-nhan-qua-tiet-kiem-dien-nuoc-giu-ve-sinh.md",
+      "years": [
+        2019
+      ],
+      "words": 291
+    },
+    {
+      "file": "uncategorized/bo-tranh-truyen-dong-luc-trong-doanh-nghiep.md",
+      "years": [
+        2019
+      ],
+      "words": 258
+    },
+    {
+      "file": "uncategorized/can-tho-xay-dung-doi-ngu-va-gia-tri-cot-loi-trong-kinh-doanh.md",
+      "years": [
+        2019
+      ],
+      "words": 415
+    },
+    {
+      "file": "uncategorized/cay-lich-su.md",
+      "years": [
+        2019
+      ],
+      "words": 195
+    },
+    {
+      "file": "uncategorized/cbtl-k1.md",
+      "years": [
+        2019
+      ],
+      "words": 445
+    },
+    {
+      "file": "uncategorized/chanhkien-nhantuongdailoan.md",
+      "years": [
+        2019
+      ],
+      "words": 1473
+    },
+    {
+      "file": "uncategorized/chay-tron-the-gioi.md",
+      "years": [
+        2019
+      ],
+      "words": 446
+    },
+    {
+      "file": "uncategorized/chinh-sach.md",
+      "years": [
+        2019
+      ],
+      "words": 1479
+    },
+    {
+      "file": "uncategorized/daisu.md",
+      "years": [
+        2019
+      ],
+      "words": 1307
+    },
+    {
+      "file": "uncategorized/dangkydaotao.md",
+      "years": [
+        2019
+      ],
+      "words": 1101
+    },
+    {
+      "file": "uncategorized/dccotloi.md",
+      "years": [
+        2019
+      ],
+      "words": 1079
+    },
+    {
+      "file": "uncategorized/dcthanhcong.md",
+      "years": [
+        2019
+      ],
+      "words": 932
+    },
+    {
+      "file": "uncategorized/dctulap.md",
+      "years": [
+        2019
+      ],
+      "words": 1187
+    },
+    {
+      "file": "uncategorized/giadinh.md",
+      "years": [
+        2019
+      ],
+      "words": 1324
+    },
+    {
+      "file": "uncategorized/ha-noi-day-con-phan-biet-dung-sai-26-05-2019.md",
+      "years": [
+        2019
+      ],
+      "words": 393
+    },
+    {
+      "file": "uncategorized/hanh-trinh-chinh-ban-la-bac-si.md",
+      "years": [
+        2019
+      ],
+      "words": 452
+    },
+    {
+      "file": "uncategorized/hanh-trinh-van-hoa-doc-vung-cao-2022-2023.md",
+      "years": [
+        2019
+      ],
+      "words": 1895
+    },
+    {
+      "file": "uncategorized/hcm-danh-thuc-y-nghia-cuoc-doi-lan-dau-tien-ra-mat-tai-viet-nam.md",
+      "years": [
+        2019
+      ],
+      "words": 530
+    },
+    {
+      "file": "uncategorized/hcm-gia-tri-song-trong-kinh-doanh-cty-bao-viet-tp-hcm-k1-11-12-05-2019.md",
+      "years": [
+        2019
+      ],
+      "words": 407
+    },
+    {
+      "file": "uncategorized/huong-dan-dang-ky.md",
+      "years": [
+        2019
+      ],
+      "words": 311
+    },
+    {
+      "file": "uncategorized/phu-quoc-gia-tri-cot-loi-trong-doanh-nghiep.md",
+      "years": [
+        2019
+      ],
+      "words": 491
+    },
+    {
+      "file": "uncategorized/quatanggiaima.md",
+      "years": [
+        2019
+      ],
+      "words": 1942
+    },
+    {
+      "file": "uncategorized/quy-luat-thanh-cong-su-tap-trung.md",
+      "years": [
+        2019
+      ],
+      "words": 693
+    },
+    {
+      "file": "uncategorized/tang-10-video-cua-thay-tran-viet-quan-ve-gia-tri-cuoc-doi.md",
+      "years": [
+        2019
+      ],
+      "words": 419
+    },
+    {
+      "file": "uncategorized/tang-bo-tranh-cau-noi-cua-vi-nhan.md",
+      "years": [
+        2019
+      ],
+      "words": 275
+    },
+    {
+      "file": "uncategorized/tang-bo-tranh-ren-noi-luc-download-ngay.md",
+      "years": [
+        2019
+      ],
+      "words": 315
+    },
+    {
+      "file": "uncategorized/tang-ebook-nhan-tuong-vo-long.md",
+      "years": [
+        2019
+      ],
+      "words": 342
+    },
+    {
+      "file": "uncategorized/thetulap.md",
+      "years": [
+        2019
+      ],
+      "words": 248
+    },
+    {
+      "file": "uncategorized/tinhhuongdc.md",
+      "years": [
+        2019
+      ],
+      "words": 928
+    },
+    {
+      "file": "uncategorized/chanhkienphunu.md",
+      "years": [
+        2020
+      ],
+      "words": 629
+    },
+    {
+      "file": "uncategorized/chinhsachhocphibke.md",
+      "years": [
+        2020
+      ],
+      "words": 2337
+    },
+    {
+      "file": "uncategorized/hanh-phuc-la-co-that.md",
+      "years": [
+        2020
+      ],
+      "words": 891
+    },
+    {
+      "file": "course/daycon3goc-noiquy1.md",
+      "years": [
+        2021
+      ],
+      "words": 1619
+    },
+    {
+      "file": "course/nhan-su-ke-thua.md",
+      "years": [
+        2021
+      ],
+      "words": 2497
+    },
+    {
+      "file": "course/nskt-ks.md",
+      "years": [
+        2021
+      ],
+      "words": 753
+    },
+    {
+      "file": "event/giaovien3goc-camnhan.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 670
+    },
+    {
+      "file": "product/sachgieohat.md",
+      "years": [
+        2021
+      ],
+      "words": 1447
+    },
+    {
+      "file": "uncategorized/10-dieu-khong-nen-noi-ra-hoa-ra-tu-mieng.md",
+      "years": [
+        2021
+      ],
+      "words": 636
+    },
+    {
+      "file": "uncategorized/10-thu-can-buong-bo-de-tro-ve-chinh-minh.md",
+      "years": [
+        2021
+      ],
+      "words": 824
+    },
+    {
+      "file": "uncategorized/3-bi-mat-cua-quoc-hoa-bieu-tuong-cho-van-hoa-dan-toc.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 735
+    },
+    {
+      "file": "uncategorized/4-bi-quyet-xem-tuong-mao-cua-co-nhan.md",
+      "years": [
+        2021
+      ],
+      "words": 643
+    },
+    {
+      "file": "uncategorized/4-cach-tao-ra-than-thai-khi-chat-cuon-hut.md",
+      "years": [
+        2018,
+        2021
+      ],
+      "words": 788
+    },
+    {
+      "file": "uncategorized/4-cach-thuc-hanh-vi-tha-cuoc-song.md",
+      "years": [
+        2021
+      ],
+      "words": 779
+    },
+    {
+      "file": "uncategorized/bat-chanh-dao-8-chia-khoa-de-thanh-cong-va-hanh-phuc-vung-ben.md",
+      "years": [
+        2021
+      ],
+      "words": 1286
+    },
+    {
+      "file": "uncategorized/bi-kip-day-con-tieu-tien-li-xi.md",
+      "years": [
+        2021
+      ],
+      "words": 422
+    },
+    {
+      "file": "uncategorized/bo-200-cau-hoi-phong-van-nhan-su.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 542
+    },
+    {
+      "file": "uncategorized/bttuoitre7.md",
+      "years": [
+        2021
+      ],
+      "words": 163
+    },
+    {
+      "file": "uncategorized/bung-nhiet-huyet-chay-dam-me.md",
+      "years": [
+        2021
+      ],
+      "words": 486
+    },
+    {
+      "file": "uncategorized/buong.md",
+      "years": [
+        2021
+      ],
+      "words": 551
+    },
+    {
+      "file": "uncategorized/cach-yeu-thuong-con-dung-cach.md",
+      "years": [
+        2021
+      ],
+      "words": 513
+    },
+    {
+      "file": "uncategorized/chanh-kien-phien-ban-hoc-hieu-hanh.md",
+      "years": [
+        2021
+      ],
+      "words": 419
+    },
+    {
+      "file": "uncategorized/chanhkientrongdoisong-noiquy.md",
+      "years": [
+        2021
+      ],
+      "words": 1915
+    },
+    {
+      "file": "uncategorized/chap-canh-uoc-mo-phu-nu-viet.md",
+      "years": [
+        2021
+      ],
+      "words": 568
+    },
+    {
+      "file": "uncategorized/chon-vo-vu-dau-tu-quan-trong-nhat-cuoc-doi-nguoi-dan-ong-2.md",
+      "years": [
+        2021
+      ],
+      "words": 1028
+    },
+    {
+      "file": "uncategorized/chung-ta-cu-mai-tham-lam.md",
+      "years": [
+        2021
+      ],
+      "words": 774
+    },
+    {
+      "file": "uncategorized/chuoi-chia-se-mien-phi-cac-tuyet-chieu-day-con-cua-thay-quan.md",
+      "years": [
+        2021
+      ],
+      "words": 297
+    },
+    {
+      "file": "uncategorized/dan-bke-di-team-building-nhu-the-nao-nhi.md",
+      "years": [
+        2021
+      ],
+      "words": 430
+    },
+    {
+      "file": "uncategorized/dau-la-coi-nguon-cua-su-may-man.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 729
+    },
+    {
+      "file": "uncategorized/dau-la-yeu-to-hinh-thanh-nen-nhan-cach-tre.md",
+      "years": [
+        2021
+      ],
+      "words": 717
+    },
+    {
+      "file": "uncategorized/dau-la-yeu-to-hinh-thanh-nen-nhan-cach-va-nang-luc-cua-mot-dua-tre.md",
+      "years": [
+        2021
+      ],
+      "words": 643
+    },
+    {
+      "file": "uncategorized/dau-tang-bang-chim-cua-nhan-su-giai-phap-cho-toan-bo.md",
+      "years": [
+        2021
+      ],
+      "words": 516
+    },
+    {
+      "file": "uncategorized/day-con-nen-nguoi-qua-tang-dau-nam-moi.md",
+      "years": [
+        2021
+      ],
+      "words": 435
+    },
+    {
+      "file": "uncategorized/day-con-truong-thanh-tu-3-goc.md",
+      "years": [
+        2021
+      ],
+      "words": 347
+    },
+    {
+      "file": "uncategorized/dnhp.md",
+      "years": [
+        2021
+      ],
+      "words": 564
+    },
+    {
+      "file": "uncategorized/dung-quen-cai-chinh-ma-tap-trung-cai-phu.md",
+      "years": [
+        2021
+      ],
+      "words": 544
+    },
+    {
+      "file": "uncategorized/dung-tin-nhung-gi-toi-dang-noi.md",
+      "years": [
+        2018,
+        2019,
+        2021
+      ],
+      "words": 1591
+    },
+    {
+      "file": "uncategorized/gia-tri-thuc-su-cua-dong-tien.md",
+      "years": [
+        2021
+      ],
+      "words": 560
+    },
+    {
+      "file": "uncategorized/giao-vien-3-goc-k2-kien-tao-nen-giao-duc-hanh-phuc.md",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "words": 344
+    },
+    {
+      "file": "uncategorized/hanh-trinh-chuyen-hoa-cuoc-doi-hai-long-31-tuoi.md",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "words": 1444
+    },
+    {
+      "file": "uncategorized/hanh-trinh-thuan-hoa-cai-toi-tu-tam-thuong-den-phi-thuong.md",
+      "years": [
+        2021
+      ],
+      "words": 519
+    },
+    {
+      "file": "uncategorized/hay-de-tam-hon-thay-doi-cuoc-doi-ban.md",
+      "years": [
+        2021
+      ],
+      "words": 545
+    },
+    {
+      "file": "uncategorized/hien-mau-nhan-dao-cho-di-la-con-mai.md",
+      "years": [
+        2021
+      ],
+      "words": 411
+    },
+    {
+      "file": "uncategorized/hoi-ngo-tet-tu-te-2021.md",
+      "years": [
+        2021
+      ],
+      "words": 770
+    },
+    {
+      "file": "uncategorized/hoidap-anpham.md",
+      "years": [
+        2021
+      ],
+      "words": 5261
+    },
+    {
+      "file": "uncategorized/hoidap-khoahoc.md",
+      "years": [
+        2019,
+        2021
+      ],
+      "words": 1911
+    },
+    {
+      "file": "uncategorized/hon-nhan-phuong-tien-hieu-qua-nhat-de-hoc.md",
+      "years": [
+        2021
+      ],
+      "words": 1078
+    },
+    {
+      "file": "uncategorized/khan-tam-hoan-khoa-tuoi-tre-k3.md",
+      "years": [
+        2021
+      ],
+      "words": 221
+    },
+    {
+      "file": "uncategorized/lam-the-nao-de-co-1-trai-tim-vung-chai.md",
+      "years": [
+        2021
+      ],
+      "words": 783
+    },
+    {
+      "file": "uncategorized/mo-hinh-tu-quan-thoi-bung-sinh-khi-doanh-nghiep.md",
+      "years": [
+        2021
+      ],
+      "words": 757
+    },
+    {
+      "file": "uncategorized/muon-quay-ve-lam-tre-con-co-duoc-khong.md",
+      "years": [
+        2021
+      ],
+      "words": 590
+    },
+    {
+      "file": "uncategorized/neu-ta-buong-bo.md",
+      "years": [
+        2021
+      ],
+      "words": 553
+    },
+    {
+      "file": "uncategorized/ngon-gio-binh-an-khi-quan-sat-tam.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 1047
+    },
+    {
+      "file": "uncategorized/nhan-tuong-ung-dung-trong-doi-song-bo-qua-roi-ram-phuc-tap.md",
+      "years": [
+        2021
+      ],
+      "words": 774
+    },
+    {
+      "file": "uncategorized/nhung-con-bao-khong-bao-gio-tat.md",
+      "years": [
+        2018,
+        2021
+      ],
+      "words": 617
+    },
+    {
+      "file": "uncategorized/nhung-su-that-dau-don-ban-phai-nhan-ra-khi-minh-da-lon.md",
+      "years": [
+        2021
+      ],
+      "words": 740
+    },
+    {
+      "file": "uncategorized/nong-cot-cua-doanh-nghiep-manh-ben-vung.md",
+      "years": [
+        2021
+      ],
+      "words": 524
+    },
+    {
+      "file": "uncategorized/phu-nu-hon-nhau-o-tam-chong.md",
+      "years": [
+        2021
+      ],
+      "words": 907
+    },
+    {
+      "file": "uncategorized/song-tu-te-voi-minh-va-nguoi.md",
+      "years": [
+        2019,
+        2021
+      ],
+      "words": 642
+    },
+    {
+      "file": "uncategorized/su-hap-dan-cua-nha-lanh-dao-biet-lang-nghe.md",
+      "years": [
+        2018,
+        2021
+      ],
+      "words": 496
+    },
+    {
+      "file": "uncategorized/su-lua-chon-dung-dan.md",
+      "years": [
+        2021
+      ],
+      "words": 1096
+    },
+    {
+      "file": "uncategorized/suy-nghi-ve-su-binh-yen-hien-tai.md",
+      "years": [
+        2021
+      ],
+      "words": 773
+    },
+    {
+      "file": "uncategorized/ta-chon-luong-thien-khong-phai-vi-ta-mem-yeu.md",
+      "years": [
+        2021
+      ],
+      "words": 625
+    },
+    {
+      "file": "uncategorized/ta-la-ai-trong-cuoc-doi-nay.md",
+      "years": [
+        2018,
+        2020,
+        2021
+      ],
+      "words": 746
+    },
+    {
+      "file": "uncategorized/tai-sao-ban-luon-gap-xui-xeo-buon-phien.md",
+      "years": [
+        2021
+      ],
+      "words": 1230
+    },
+    {
+      "file": "uncategorized/tam-ban-do-di-den-su-hanh-phuc-cua-tuoi-tre.md",
+      "years": [
+        2021
+      ],
+      "words": 652
+    },
+    {
+      "file": "uncategorized/tho-luc-giac-ve-tinh-yeu-doi-lua.md",
+      "years": [
+        2018,
+        2021
+      ],
+      "words": 797
+    },
+    {
+      "file": "uncategorized/thucduong.md",
+      "years": [
+        2019,
+        2021
+      ],
+      "words": 1432
+    },
+    {
+      "file": "uncategorized/thuong-duoc-1-nguoi-kho-thuong.md",
+      "years": [
+        2021
+      ],
+      "words": 816
+    },
+    {
+      "file": "uncategorized/tien-va-dao-duc.md",
+      "years": [
+        2021
+      ],
+      "words": 986
+    },
+    {
+      "file": "uncategorized/tieng-chuong-tinh-thuc.md",
+      "years": [
+        2021
+      ],
+      "words": 279
+    },
+    {
+      "file": "uncategorized/tim-ve-chinh-ban-than-minh.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 506
+    },
+    {
+      "file": "uncategorized/tinhthuc.md",
+      "years": [
+        2021
+      ],
+      "words": 868
+    },
+    {
+      "file": "uncategorized/tot-cung-cua-noi-dau-va-buoc-ngoat-thay-doi-cuoc-doi-co-gai-tuoi-31.md",
+      "years": [
+        2018,
+        2020,
+        2021
+      ],
+      "words": 1453
+    },
+    {
+      "file": "uncategorized/tro-choi-tam-ly-cua-nha-tuyen-dung.md",
+      "years": [
+        2021
+      ],
+      "words": 1266
+    },
+    {
+      "file": "uncategorized/tu-nguyen.md",
+      "years": [
+        2021
+      ],
+      "words": 624
+    },
+    {
+      "file": "uncategorized/tu-quan-thoi-bung-sinh-khi-doanh-nghiep.md",
+      "years": [
+        2021
+      ],
+      "words": 725
+    },
+    {
+      "file": "uncategorized/tuoi-tre-dam-me-khat-vong-chinh-phuc-nhung-uoc-mo.md",
+      "years": [
+        2020,
+        2021
+      ],
+      "words": 611
+    },
+    {
+      "file": "uncategorized/tuoi-tre-khong-ap-luc-doi-den-khi-nao.md",
+      "years": [
+        2021
+      ],
+      "words": 748
+    },
+    {
+      "file": "uncategorized/van-hoa-doc-viet-nam.md",
+      "years": [
+        2021
+      ],
+      "words": 342
+    },
+    {
+      "file": "uncategorized/ve-dep-cua-su-ran-nut.md",
+      "years": [
+        2021
+      ],
+      "words": 665
+    },
+    {
+      "file": "uncategorized/vi-sao-ta-yeu-nhau-cot-loi-cua-tinh-yeu-la-gi.md",
+      "years": [
+        2019,
+        2021
+      ],
+      "words": 627
+    },
+    {
+      "file": "uncategorized/xay-dung-mo-hinh-xanh-ngoc-tai-bke.md",
+      "years": [
+        2021
+      ],
+      "words": 598
+    },
+    {
+      "file": "course/ck2-2.md",
+      "years": [
+        2022
+      ],
+      "words": 1333
+    },
+    {
+      "file": "course/daycondaibang.md",
+      "years": [
+        2022
+      ],
+      "words": 767
+    },
+    {
+      "file": "course/dayconhp.md",
+      "years": [
+        2022
+      ],
+      "words": 687
+    },
+    {
+      "file": "course/kinh-dich-qua.md",
+      "years": [
+        2022
+      ],
+      "words": 647
+    },
+    {
+      "file": "course/nhantuongdn.md",
+      "years": [
+        2022
+      ],
+      "words": 958
+    },
+    {
+      "file": "course/renluyenchienbinh.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 5170
+    },
+    {
+      "file": "course/team-quatang.md",
+      "years": [
+        2022
+      ],
+      "words": 2088
+    },
+    {
+      "file": "uncategorized/21-ngay-dong-hanh-chuyen-hoa.md",
+      "years": [
+        2022
+      ],
+      "words": 1754
+    },
+    {
+      "file": "uncategorized/21ngay-k2.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 1181
+    },
+    {
+      "file": "uncategorized/3ngaydocviconyeu.md",
+      "years": [
+        2022
+      ],
+      "words": 1159
+    },
+    {
+      "file": "uncategorized/chang-chanh-kien-1.md",
+      "years": [
+        2022
+      ],
+      "words": 1476
+    },
+    {
+      "file": "uncategorized/chuyengiao5ngay.md",
+      "years": [
+        2022
+      ],
+      "words": 866
+    },
+    {
+      "file": "uncategorized/ck1vabis.md",
+      "years": [
+        2022
+      ],
+      "words": 2644
+    },
+    {
+      "file": "uncategorized/cmtt-k5.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 815
+    },
+    {
+      "file": "uncategorized/coach-k1.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 898
+    },
+    {
+      "file": "uncategorized/dctnt-nangcap.md",
+      "years": [
+        2022
+      ],
+      "words": 215
+    },
+    {
+      "file": "uncategorized/donghanhchang2.md",
+      "years": [
+        2022
+      ],
+      "words": 772
+    },
+    {
+      "file": "uncategorized/dtbtpt-thongtincoach.md",
+      "years": [
+        2022
+      ],
+      "words": 242
+    },
+    {
+      "file": "uncategorized/duongsinh.md",
+      "years": [
+        2022
+      ],
+      "words": 828
+    },
+    {
+      "file": "uncategorized/giadinhdaibang.md",
+      "years": [
+        2022
+      ],
+      "words": 1111
+    },
+    {
+      "file": "uncategorized/giaimahssv.md",
+      "years": [
+        2022
+      ],
+      "words": 2706
+    },
+    {
+      "file": "uncategorized/gieohatthienlanh.md",
+      "years": [
+        2022
+      ],
+      "words": 1576
+    },
+    {
+      "file": "uncategorized/kichhoattambao.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 2001
+    },
+    {
+      "file": "uncategorized/quantri3goc.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 1815
+    },
+    {
+      "file": "uncategorized/sktn.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 1675
+    },
+    {
+      "file": "uncategorized/taacdongcotsong-k5.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 1169
+    },
+    {
+      "file": "uncategorized/tdcsk5.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 1128
+    },
+    {
+      "file": "uncategorized/thiennguyenttvn.md",
+      "years": [
+        2019,
+        2022
+      ],
+      "words": 2335
+    },
+    {
+      "file": "uncategorized/xay-dung-doi-ngu-2.md",
+      "years": [
+        2022
+      ],
+      "words": 1433
+    },
+    {
+      "file": "uncategorized/yeu-truong-thanh-hon-nhan-hanh-phuc.md",
+      "years": [
+        2022
+      ],
+      "words": 889
+    },
+    {
+      "file": "about/lich-cb3g.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 2488
+    },
+    {
+      "file": "about/lichhocbong.md",
+      "years": [
+        2023
+      ],
+      "words": 117
+    },
+    {
+      "file": "course/nhantuongungdung.md",
+      "years": [
+        2023
+      ],
+      "words": 1679
+    },
+    {
+      "file": "course/quatritue.md",
+      "years": [
+        2023
+      ],
+      "words": 1363
+    },
+    {
+      "file": "uncategorized/21ngay-k3.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 1059
+    },
+    {
+      "file": "uncategorized/2ngaytinhthuc.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 796
+    },
+    {
+      "file": "uncategorized/5n-k5.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 1362
+    },
+    {
+      "file": "uncategorized/6h-k2.md",
+      "years": [
+        2019,
+        2022,
+        2023
+      ],
+      "words": 1699
+    },
+    {
+      "file": "uncategorized/6h-k4.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 1425
+    },
+    {
+      "file": "uncategorized/7169d24d63f6fe4b4862410012801842b89377234371.md",
+      "years": [
+        2019,
+        2022,
+        2023
+      ],
+      "words": 2072
+    },
+    {
+      "file": "uncategorized/8chiakhoatritue.md",
+      "years": [
+        2023
+      ],
+      "words": 585
+    },
+    {
+      "file": "uncategorized/apsuat.md",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "words": 1928
+    },
+    {
+      "file": "uncategorized/camping3g.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 1221
+    },
+    {
+      "file": "uncategorized/cb3g1n.md",
+      "years": [
+        2019,
+        2022,
+        2023
+      ],
+      "words": 5827
+    },
+    {
+      "file": "uncategorized/chanhkien1yt.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 3635
+    },
+    {
+      "file": "uncategorized/chonchong.md",
+      "years": [
+        2023
+      ],
+      "words": 1020
+    },
+    {
+      "file": "uncategorized/chualanhthantam.md",
+      "years": [
+        2023
+      ],
+      "words": 756
+    },
+    {
+      "file": "uncategorized/ckdvk4-hanhtrinh.md",
+      "years": [
+        2023
+      ],
+      "words": 2220
+    },
+    {
+      "file": "uncategorized/cmtt-k6.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 975
+    },
+    {
+      "file": "uncategorized/dn3g-clb.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 1481
+    },
+    {
+      "file": "uncategorized/dotphasunghiep.md",
+      "years": [
+        2023
+      ],
+      "words": 900
+    },
+    {
+      "file": "uncategorized/dvcy.md",
+      "years": [
+        2018,
+        2023
+      ],
+      "words": 3842
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh3goc.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 1900
+    },
+    {
+      "file": "uncategorized/giaimasunghieptrongmo.md",
+      "years": [
+        2023
+      ],
+      "words": 315
+    },
+    {
+      "file": "uncategorized/giatrisongtronggiaoduc.md",
+      "years": [
+        2023
+      ],
+      "words": 145
+    },
+    {
+      "file": "uncategorized/giatrisongtuoiteen.md",
+      "years": [
+        2023
+      ],
+      "words": 2354
+    },
+    {
+      "file": "uncategorized/hen-ho.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 1678
+    },
+    {
+      "file": "uncategorized/kinh-doanh.md",
+      "years": [
+        2023
+      ],
+      "words": 1501
+    },
+    {
+      "file": "uncategorized/kv3g-hanhtrinh.md",
+      "years": [
+        2023
+      ],
+      "words": 2374
+    },
+    {
+      "file": "uncategorized/luongtam.md",
+      "years": [
+        2023
+      ],
+      "words": 896
+    },
+    {
+      "file": "uncategorized/motngayhanhphuctsh.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 925
+    },
+    {
+      "file": "uncategorized/tacdongcotsong.md",
+      "years": [
+        2022,
+        2023
+      ],
+      "words": 1383
+    },
+    {
+      "file": "uncategorized/taiwan.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 1732
+    },
+    {
+      "file": "uncategorized/taophuoc.md",
+      "years": [
+        2023
+      ],
+      "words": 280
+    },
+    {
+      "file": "uncategorized/thanhnienlapnghiep.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 3123
+    },
+    {
+      "file": "uncategorized/thuc-tinh-muc-dich-song.md",
+      "years": [
+        2018,
+        2022,
+        2023
+      ],
+      "words": 4263
+    },
+    {
+      "file": "uncategorized/traichienbinh3goc.md",
+      "years": [
+        2018,
+        2019,
+        2022,
+        2023
+      ],
+      "words": 5294
+    },
+    {
+      "file": "uncategorized/traitimngoctrai.md",
+      "years": [
+        2023
+      ],
+      "words": 2191
+    },
+    {
+      "file": "uncategorized/trituevungcao2022.md",
+      "years": [
+        2019,
+        2022,
+        2023
+      ],
+      "words": 2981
+    },
+    {
+      "file": "uncategorized/tyhnk6-tranghoctap.md",
+      "years": [
+        2023
+      ],
+      "words": 1092
+    },
+    {
+      "file": "uncategorized/videocontent.md",
+      "years": [
+        2023
+      ],
+      "words": 1232
+    },
+    {
+      "file": "uncategorized/viendongthuchanh.md",
+      "years": [
+        2019,
+        2023
+      ],
+      "words": 979
+    },
+    {
+      "file": "uncategorized/yeutruongthanh.md",
+      "years": [
+        2023
+      ],
+      "words": 810
+    },
+    {
+      "file": "about/lich2.md",
+      "years": [
+        2023,
+        2024
+      ],
+      "words": 4886
+    },
+    {
+      "file": "course/lam-ban-voi-cam-xuc.md",
+      "years": [
+        2024
+      ],
+      "words": 961
+    },
+    {
+      "file": "course/nhantam-ads-deal.md",
+      "years": [
+        2023,
+        2024
+      ],
+      "words": 2358
+    },
+    {
+      "file": "course/nhantam-ads.md",
+      "years": [
+        2024
+      ],
+      "words": 2830
+    },
+    {
+      "file": "course/nhantam-cenvi.md",
+      "years": [
+        2024
+      ],
+      "words": 2711
+    },
+    {
+      "file": "course/nhantuongnami.md",
+      "years": [
+        2024
+      ],
+      "words": 1460
+    },
+    {
+      "file": "course/nhantuongtiktok.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 1236
+    },
+    {
+      "file": "course/yhct-1.md",
+      "years": [
+        2024
+      ],
+      "words": 2464
+    },
+    {
+      "file": "uncategorized/cam-thumoi.md",
+      "years": [
+        2024
+      ],
+      "words": 144
+    },
+    {
+      "file": "uncategorized/camon-3ngaytsh.md",
+      "years": [
+        2024
+      ],
+      "words": 133
+    },
+    {
+      "file": "uncategorized/camtest-sachsuviet.md",
+      "years": [
+        2020,
+        2022,
+        2024
+      ],
+      "words": 1800
+    },
+    {
+      "file": "uncategorized/canbangcamxuc.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 1838
+    },
+    {
+      "file": "uncategorized/cbkh.md",
+      "years": [
+        2024
+      ],
+      "words": 313
+    },
+    {
+      "file": "uncategorized/chametinhthucconthanhtai.md",
+      "years": [
+        2024
+      ],
+      "words": 1286
+    },
+    {
+      "file": "uncategorized/chiasecongdong.md",
+      "years": [
+        2023,
+        2024
+      ],
+      "words": 2966
+    },
+    {
+      "file": "uncategorized/chienbinh3goc-ads.md",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2024
+      ],
+      "words": 3222
+    },
+    {
+      "file": "uncategorized/chienbinh3goc.md",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "words": 5199
+    },
+    {
+      "file": "uncategorized/chienbinhtuhoc.md",
+      "years": [
+        2019,
+        2022,
+        2023,
+        2024
+      ],
+      "words": 2272
+    },
+    {
+      "file": "uncategorized/chienbinhtulap.md",
+      "years": [
+        2019,
+        2023,
+        2024
+      ],
+      "words": 1776
+    },
+    {
+      "file": "uncategorized/chinhphuc.md",
+      "years": [
+        2018,
+        2024
+      ],
+      "words": 1682
+    },
+    {
+      "file": "uncategorized/chonbandoi.md",
+      "years": [
+        2024
+      ],
+      "words": 860
+    },
+    {
+      "file": "uncategorized/chuyengiaok6.md",
+      "years": [
+        2024
+      ],
+      "words": 2135
+    },
+    {
+      "file": "uncategorized/ck1mh.md",
+      "years": [
+        2024
+      ],
+      "words": 3100
+    },
+    {
+      "file": "uncategorized/ck1nghean.md",
+      "years": [
+        2024
+      ],
+      "words": 3837
+    },
+    {
+      "file": "uncategorized/ckgd-ads.md",
+      "years": [
+        2024
+      ],
+      "words": 3036
+    },
+    {
+      "file": "uncategorized/cuocdoi-ads.md",
+      "years": [
+        2024
+      ],
+      "words": 1426
+    },
+    {
+      "file": "uncategorized/cuocdoi.md",
+      "years": [
+        2024
+      ],
+      "words": 1404
+    },
+    {
+      "file": "uncategorized/dinhduong.md",
+      "years": [
+        2024
+      ],
+      "words": 1447
+    },
+    {
+      "file": "uncategorized/ditim_lesongf.md",
+      "years": [
+        2019,
+        2023,
+        2024
+      ],
+      "words": 1590
+    },
+    {
+      "file": "uncategorized/ditimlesong2ngay.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 1170
+    },
+    {
+      "file": "uncategorized/dn3g.md",
+      "years": [
+        2024
+      ],
+      "words": 1751
+    },
+    {
+      "file": "uncategorized/dn6h.md",
+      "years": [
+        2024
+      ],
+      "words": 2075
+    },
+    {
+      "file": "uncategorized/docsachsau.md",
+      "years": [
+        2024
+      ],
+      "words": 1780
+    },
+    {
+      "file": "uncategorized/doctuong.md",
+      "years": [
+        2024
+      ],
+      "words": 520
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh.md",
+      "years": [
+        2022,
+        2024
+      ],
+      "words": 1550
+    },
+    {
+      "file": "uncategorized/giadinhtritue.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 2169
+    },
+    {
+      "file": "uncategorized/giaimasunghiep.md",
+      "years": [
+        2018,
+        2022,
+        2023,
+        2024
+      ],
+      "words": 3509
+    },
+    {
+      "file": "uncategorized/giaimasunghiepk12.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 3431
+    },
+    {
+      "file": "uncategorized/gocnhinaq.md",
+      "years": [
+        2024
+      ],
+      "words": 1319
+    },
+    {
+      "file": "uncategorized/khobauxuyenviet.md",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "words": 2552
+    },
+    {
+      "file": "uncategorized/lamchu.md",
+      "years": [
+        2024
+      ],
+      "words": 860
+    },
+    {
+      "file": "uncategorized/lamchunoitam.md",
+      "years": [
+        2024
+      ],
+      "words": 783
+    },
+    {
+      "file": "uncategorized/lbvcx-ads.md",
+      "years": [
+        2024
+      ],
+      "words": 1070
+    },
+    {
+      "file": "uncategorized/meo1h.md",
+      "years": [
+        2024
+      ],
+      "words": 1226
+    },
+    {
+      "file": "uncategorized/meotietkiem1h.md",
+      "years": [
+        2024
+      ],
+      "words": 1226
+    },
+    {
+      "file": "uncategorized/motngayhanhphuc.md",
+      "years": [
+        2018,
+        2023,
+        2024
+      ],
+      "words": 1987
+    },
+    {
+      "file": "uncategorized/pre-order-vskh3.md",
+      "years": [
+        2020,
+        2022,
+        2024
+      ],
+      "words": 1665
+    },
+    {
+      "file": "uncategorized/sangtao-canva-ai.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 694
+    },
+    {
+      "file": "uncategorized/tdcs.md",
+      "years": [
+        2024
+      ],
+      "words": 1162
+    },
+    {
+      "file": "uncategorized/thanhloc.md",
+      "years": [
+        2024
+      ],
+      "words": 1039
+    },
+    {
+      "file": "uncategorized/thoihonnhancach.md",
+      "years": [
+        2024
+      ],
+      "words": 1692
+    },
+    {
+      "file": "uncategorized/thongtue-nam.md",
+      "years": [
+        2024
+      ],
+      "words": 3376
+    },
+    {
+      "file": "uncategorized/thongtue-nu.md",
+      "years": [
+        2024
+      ],
+      "words": 3320
+    },
+    {
+      "file": "uncategorized/thuatquyetdinh.md",
+      "years": [
+        2024
+      ],
+      "words": 1340
+    },
+    {
+      "file": "uncategorized/thucchienx3-ads.md",
+      "years": [
+        2023,
+        2024
+      ],
+      "words": 2254
+    },
+    {
+      "file": "uncategorized/thucchienx3.md",
+      "years": [
+        2023,
+        2024
+      ],
+      "words": 2249
+    },
+    {
+      "file": "uncategorized/tinh-yeu-hon-nhan-3-goc.md",
+      "years": [
+        2018,
+        2024
+      ],
+      "words": 1579
+    },
+    {
+      "file": "uncategorized/tinhnhue.md",
+      "years": [
+        2024
+      ],
+      "words": 1101
+    },
+    {
+      "file": "uncategorized/trithucdung.md",
+      "years": [
+        2019,
+        2024
+      ],
+      "words": 1492
+    },
+    {
+      "file": "uncategorized/tuduy.md",
+      "years": [
+        2024
+      ],
+      "words": 802
+    },
+    {
+      "file": "uncategorized/vietsukieuhung.md",
+      "years": [
+        2020,
+        2022,
+        2024
+      ],
+      "words": 1925
+    },
+    {
+      "file": "uncategorized/xbbh.md",
+      "years": [
+        2024
+      ],
+      "words": 1124
+    },
+    {
+      "file": "uncategorized/yhocviendong.md",
+      "years": [
+        2019,
+        2023,
+        2024
+      ],
+      "words": 1155
+    },
+    {
+      "file": "uncategorized/ytuong.md",
+      "years": [
+        2024
+      ],
+      "words": 646
+    }
+  ],
+  "multi_version_groups": {
+    "": [
+      {
+        "file": "location/camau.md",
+        "max_year": 2025,
+        "words": 466,
+        "has_recent": true
+      },
+      {
+        "file": "location/danang.md",
+        "max_year": 2026,
+        "words": 633,
+        "has_recent": true
+      },
+      {
+        "file": "location/dongnai.md",
+        "max_year": 2025,
+        "words": 320,
+        "has_recent": true
+      }
+    ],
+    "1cham": [
+      {
+        "file": "uncategorized/1cham-ver1.md",
+        "max_year": 0,
+        "words": 2241,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/1cham.md",
+        "max_year": 2025,
+        "words": 5200,
+        "has_recent": true
+      }
+    ],
+    "21ngay": [
+      {
+        "file": "uncategorized/21ngay-k2.md",
+        "max_year": 2022,
+        "words": 1181,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/21ngay-k3.md",
+        "max_year": 2023,
+        "words": 1059,
+        "has_recent": false
+      }
+    ],
+    "6h": [
+      {
+        "file": "uncategorized/6h-k2.md",
+        "max_year": 2023,
+        "words": 1699,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/6h-k4.md",
+        "max_year": 2023,
+        "words": 1425,
+        "has_recent": false
+      }
+    ],
+    "cmtt": [
+      {
+        "file": "uncategorized/cmtt-k5.md",
+        "max_year": 2022,
+        "words": 815,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/cmtt-k6.md",
+        "max_year": 2023,
+        "words": 975,
+        "has_recent": false
+      }
+    ],
+    "daycon3goc": [
+      {
+        "file": "course/daycon3goc-noiquy1.md",
+        "max_year": 2021,
+        "words": 1619,
+        "has_recent": false
+      },
+      {
+        "file": "course/daycon3goc.md",
+        "max_year": 2026,
+        "words": 5895,
+        "has_recent": true
+      }
+    ],
+    "dn3g-clb": [
+      {
+        "file": "uncategorized/dn3g-clb-v2.md",
+        "max_year": 2025,
+        "words": 1833,
+        "has_recent": true
+      },
+      {
+        "file": "uncategorized/dn3g-clb.md",
+        "max_year": 2023,
+        "words": 1481,
+        "has_recent": false
+      }
+    ],
+    "giaimasunghiep": [
+      {
+        "file": "uncategorized/giaimasunghiep.md",
+        "max_year": 2024,
+        "words": 3509,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/giaimasunghiepk12.md",
+        "max_year": 2024,
+        "words": 3431,
+        "has_recent": false
+      }
+    ],
+    "tdcs": [
+      {
+        "file": "uncategorized/tdcs.md",
+        "max_year": 2024,
+        "words": 1162,
+        "has_recent": false
+      },
+      {
+        "file": "uncategorized/tdcsk5.md",
+        "max_year": 2022,
+        "words": 1128,
+        "has_recent": false
+      }
+    ]
+  },
+  "high_noise": [
+    {
+      "file": "course/daycon3goc-noiquy1.md",
+      "noise_count": 3,
+      "words": 1619
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh.md",
+      "noise_count": 3,
+      "words": 1550
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh3goc.md",
+      "noise_count": 3,
+      "words": 1900
+    },
+    {
+      "file": "about/lich-cb3g.md",
+      "noise_count": 2,
+      "words": 2488
+    },
+    {
+      "file": "course/10x.md",
+      "noise_count": 2,
+      "words": 2124
+    },
+    {
+      "file": "uncategorized/chanhkienphunu.md",
+      "noise_count": 2,
+      "words": 629
+    },
+    {
+      "file": "uncategorized/dn3g.md",
+      "noise_count": 2,
+      "words": 1751
+    },
+    {
+      "file": "uncategorized/hen-ho.md",
+      "noise_count": 2,
+      "words": 1678
+    },
+    {
+      "file": "uncategorized/nhadaotaokns3goc.md",
+      "noise_count": 2,
+      "words": 273
+    }
+  ],
+  "recommended_remove": [
+    {
+      "file": "about/lich-cb3g.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2488
+    },
+    {
+      "file": "about/lich2.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 4886
+    },
+    {
+      "file": "about/lichhocbong.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 117
+    },
+    {
+      "file": "course/10x.md",
+      "reason": "high noise (2 patterns)",
+      "max_year": 2026,
+      "words": 2124
+    },
+    {
+      "file": "course/chanhkienchuyensau.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 4621
+    },
+    {
+      "file": "course/ck2-2.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1333
+    },
+    {
+      "file": "course/day-con-nen-nguoi.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 996
+    },
+    {
+      "file": "course/daycon3goc-noiquy1.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1619
+    },
+    {
+      "file": "course/daycondaibang.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 767
+    },
+    {
+      "file": "course/dayconhp.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 687
+    },
+    {
+      "file": "course/dcdaibang.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 515
+    },
+    {
+      "file": "course/kinh-dich-qua.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 647
+    },
+    {
+      "file": "course/lam-ban-voi-cam-xuc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 961
+    },
+    {
+      "file": "course/ldcmon.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 790
+    },
+    {
+      "file": "course/nhan-su-ke-thua.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 2497
+    },
+    {
+      "file": "course/nhantam-ads-deal.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2358
+    },
+    {
+      "file": "course/nhantam-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2830
+    },
+    {
+      "file": "course/nhantam-cenvi.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2711
+    },
+    {
+      "file": "course/nhantuongdn.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 958
+    },
+    {
+      "file": "course/nhantuongnami.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1460
+    },
+    {
+      "file": "course/nhantuongtiktok.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1236
+    },
+    {
+      "file": "course/nhantuongungdung.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1679
+    },
+    {
+      "file": "course/nskt-ks.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 753
+    },
+    {
+      "file": "course/quatritue.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1363
+    },
+    {
+      "file": "course/renluyenchienbinh.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 5170
+    },
+    {
+      "file": "course/team-quatang.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 2088
+    },
+    {
+      "file": "course/yhct-1.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2464
+    },
+    {
+      "file": "event/chuahuequang.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1158
+    },
+    {
+      "file": "event/giaovien3goc-camnhan.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 670
+    },
+    {
+      "file": "product/sachgieohat.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1447
+    },
+    {
+      "file": "uncategorized/10-dieu-khong-nen-noi-ra-hoa-ra-tu-mieng.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 636
+    },
+    {
+      "file": "uncategorized/10-thu-can-buong-bo-de-tro-ve-chinh-minh.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 824
+    },
+    {
+      "file": "uncategorized/21-ngay-dong-hanh-chuyen-hoa.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1754
+    },
+    {
+      "file": "uncategorized/21ngay-k2.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1181
+    },
+    {
+      "file": "uncategorized/21ngay-k3.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1059
+    },
+    {
+      "file": "uncategorized/2ngaytinhthuc.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 796
+    },
+    {
+      "file": "uncategorized/3-bi-mat-cua-quoc-hoa-bieu-tuong-cho-van-hoa-dan-toc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 735
+    },
+    {
+      "file": "uncategorized/3ngaydocviconyeu.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1159
+    },
+    {
+      "file": "uncategorized/4-bi-quyet-xem-tuong-mao-cua-co-nhan.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 643
+    },
+    {
+      "file": "uncategorized/4-cach-tao-ra-than-thai-khi-chat-cuon-hut.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 788
+    },
+    {
+      "file": "uncategorized/4-cach-thuc-hanh-vi-tha-cuoc-song.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 779
+    },
+    {
+      "file": "uncategorized/5n-k5.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1362
+    },
+    {
+      "file": "uncategorized/6h-k2.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1699
+    },
+    {
+      "file": "uncategorized/6h-k4.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1425
+    },
+    {
+      "file": "uncategorized/7169d24d63f6fe4b4862410012801842b89377234371.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2072
+    },
+    {
+      "file": "uncategorized/8chiakhoatritue.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 585
+    },
+    {
+      "file": "uncategorized/apsuat.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1928
+    },
+    {
+      "file": "uncategorized/bat-chanh-dao-8-chia-khoa-de-thanh-cong-va-hanh-phuc-vung-ben.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1286
+    },
+    {
+      "file": "uncategorized/bi-kip-day-con-tieu-tien-li-xi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 422
+    },
+    {
+      "file": "uncategorized/bo-200-cau-hoi-phong-van-nhan-su.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 542
+    },
+    {
+      "file": "uncategorized/bo-tranh-duc-phat-trong-long-em.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 244
+    },
+    {
+      "file": "uncategorized/bo-tranh-nhan-qua-tiet-kiem-dien-nuoc-giu-ve-sinh.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 291
+    },
+    {
+      "file": "uncategorized/bo-tranh-truyen-dong-luc-trong-doanh-nghiep.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 258
+    },
+    {
+      "file": "uncategorized/bttuoitre7.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 163
+    },
+    {
+      "file": "uncategorized/bung-nhiet-huyet-chay-dam-me.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 486
+    },
+    {
+      "file": "uncategorized/buong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 551
+    },
+    {
+      "file": "uncategorized/cach-yeu-thuong-con-dung-cach.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 513
+    },
+    {
+      "file": "uncategorized/cam-thumoi.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 144
+    },
+    {
+      "file": "uncategorized/camon-3ngaytsh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 133
+    },
+    {
+      "file": "uncategorized/camping3g.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1221
+    },
+    {
+      "file": "uncategorized/camtest-sachsuviet.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1800
+    },
+    {
+      "file": "uncategorized/can-tho-xay-dung-doi-ngu-va-gia-tri-cot-loi-trong-kinh-doanh.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 415
+    },
+    {
+      "file": "uncategorized/canbangcamxuc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1838
+    },
+    {
+      "file": "uncategorized/cay-lich-su.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 195
+    },
+    {
+      "file": "uncategorized/cb3g1n.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 5827
+    },
+    {
+      "file": "uncategorized/cbkh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 313
+    },
+    {
+      "file": "uncategorized/cbtl-k1.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 445
+    },
+    {
+      "file": "uncategorized/chametinhthucconthanhtai.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1286
+    },
+    {
+      "file": "uncategorized/chang-chanh-kien-1.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1476
+    },
+    {
+      "file": "uncategorized/chanh-kien-phien-ban-hoc-hieu-hanh.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 419
+    },
+    {
+      "file": "uncategorized/chanhkien-nhantuongdailoan.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1473
+    },
+    {
+      "file": "uncategorized/chanhkien1yt.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 3635
+    },
+    {
+      "file": "uncategorized/chanhkienphunu.md",
+      "reason": "outdated (max year: 2020)",
+      "max_year": 2020,
+      "words": 629
+    },
+    {
+      "file": "uncategorized/chanhkientrongdoisong-noiquy.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1915
+    },
+    {
+      "file": "uncategorized/chap-canh-uoc-mo-phu-nu-viet.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 568
+    },
+    {
+      "file": "uncategorized/chay-tron-the-gioi.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 446
+    },
+    {
+      "file": "uncategorized/chiasecongdong.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2966
+    },
+    {
+      "file": "uncategorized/chienbinh3goc-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3222
+    },
+    {
+      "file": "uncategorized/chienbinh3goc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 5199
+    },
+    {
+      "file": "uncategorized/chienbinhtuhoc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2272
+    },
+    {
+      "file": "uncategorized/chienbinhtulap.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1776
+    },
+    {
+      "file": "uncategorized/chinh-sach.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1479
+    },
+    {
+      "file": "uncategorized/chinhphuc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1682
+    },
+    {
+      "file": "uncategorized/chinhsachhocphibke.md",
+      "reason": "outdated (max year: 2020)",
+      "max_year": 2020,
+      "words": 2337
+    },
+    {
+      "file": "uncategorized/chon-vo-vu-dau-tu-quan-trong-nhat-cuoc-doi-nguoi-dan-ong-2.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1028
+    },
+    {
+      "file": "uncategorized/chonbandoi.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 860
+    },
+    {
+      "file": "uncategorized/chonchong.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1020
+    },
+    {
+      "file": "uncategorized/chualanhthantam.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 756
+    },
+    {
+      "file": "uncategorized/chung-ta-cu-mai-tham-lam.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 774
+    },
+    {
+      "file": "uncategorized/chuoi-chia-se-mien-phi-cac-tuyet-chieu-day-con-cua-thay-quan.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 297
+    },
+    {
+      "file": "uncategorized/chuyengiao5ngay.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 866
+    },
+    {
+      "file": "uncategorized/chuyengiaok6.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2135
+    },
+    {
+      "file": "uncategorized/ck1mh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3100
+    },
+    {
+      "file": "uncategorized/ck1nghean.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3837
+    },
+    {
+      "file": "uncategorized/ck1vabis.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 2644
+    },
+    {
+      "file": "uncategorized/ckdvk4-hanhtrinh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2220
+    },
+    {
+      "file": "uncategorized/ckgd-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3036
+    },
+    {
+      "file": "uncategorized/cmtt-k5.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 815
+    },
+    {
+      "file": "uncategorized/cmtt-k6.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 975
+    },
+    {
+      "file": "uncategorized/coach-k1.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 898
+    },
+    {
+      "file": "uncategorized/cuocdoi-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1426
+    },
+    {
+      "file": "uncategorized/cuocdoi.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1404
+    },
+    {
+      "file": "uncategorized/daisu.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1307
+    },
+    {
+      "file": "uncategorized/dan-bke-di-team-building-nhu-the-nao-nhi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 430
+    },
+    {
+      "file": "uncategorized/dangkydaotao.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1101
+    },
+    {
+      "file": "uncategorized/dau-la-coi-nguon-cua-su-may-man.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 729
+    },
+    {
+      "file": "uncategorized/dau-la-yeu-to-hinh-thanh-nen-nhan-cach-tre.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 717
+    },
+    {
+      "file": "uncategorized/dau-la-yeu-to-hinh-thanh-nen-nhan-cach-va-nang-luc-cua-mot-dua-tre.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 643
+    },
+    {
+      "file": "uncategorized/dau-tang-bang-chim-cua-nhan-su-giai-phap-cho-toan-bo.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 516
+    },
+    {
+      "file": "uncategorized/day-con-nen-nguoi-qua-tang-dau-nam-moi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 435
+    },
+    {
+      "file": "uncategorized/day-con-truong-thanh-tu-3-goc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 347
+    },
+    {
+      "file": "uncategorized/dccotloi.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1079
+    },
+    {
+      "file": "uncategorized/dcthanhcong.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 932
+    },
+    {
+      "file": "uncategorized/dctnt-nangcap.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 215
+    },
+    {
+      "file": "uncategorized/dctulap.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1187
+    },
+    {
+      "file": "uncategorized/dinhduong.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1447
+    },
+    {
+      "file": "uncategorized/ditim_lesongf.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1590
+    },
+    {
+      "file": "uncategorized/ditimlesong2ngay.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1170
+    },
+    {
+      "file": "uncategorized/dn3g-clb.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1481
+    },
+    {
+      "file": "uncategorized/dn3g.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1751
+    },
+    {
+      "file": "uncategorized/dn6h.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2075
+    },
+    {
+      "file": "uncategorized/dnhp.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 564
+    },
+    {
+      "file": "uncategorized/docsachsau.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1780
+    },
+    {
+      "file": "uncategorized/doctuong.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 520
+    },
+    {
+      "file": "uncategorized/donghanhchang2.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 772
+    },
+    {
+      "file": "uncategorized/dotphasunghiep.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 900
+    },
+    {
+      "file": "uncategorized/dtbtpt-thongtincoach.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 242
+    },
+    {
+      "file": "uncategorized/dung-quen-cai-chinh-ma-tap-trung-cai-phu.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 544
+    },
+    {
+      "file": "uncategorized/dung-tin-nhung-gi-toi-dang-noi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1591
+    },
+    {
+      "file": "uncategorized/duongsinh.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 828
+    },
+    {
+      "file": "uncategorized/dvcy.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 3842
+    },
+    {
+      "file": "uncategorized/gia-tri-thuc-su-cua-dong-tien.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 560
+    },
+    {
+      "file": "uncategorized/giadinh.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1324
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1550
+    },
+    {
+      "file": "uncategorized/giadinhchienbinh3goc.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1900
+    },
+    {
+      "file": "uncategorized/giadinhdaibang.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1111
+    },
+    {
+      "file": "uncategorized/giadinhtritue.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2169
+    },
+    {
+      "file": "uncategorized/giaimahssv.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 2706
+    },
+    {
+      "file": "uncategorized/giaimasunghiep.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3509
+    },
+    {
+      "file": "uncategorized/giaimasunghiepk12.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3431
+    },
+    {
+      "file": "uncategorized/giaimasunghieptrongmo.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 315
+    },
+    {
+      "file": "uncategorized/giao-vien-3-goc-k2-kien-tao-nen-giao-duc-hanh-phuc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 344
+    },
+    {
+      "file": "uncategorized/giatrisongtronggiaoduc.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 145
+    },
+    {
+      "file": "uncategorized/giatrisongtuoiteen.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2354
+    },
+    {
+      "file": "uncategorized/gieohatthienlanh.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1576
+    },
+    {
+      "file": "uncategorized/gocnhinaq.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1319
+    },
+    {
+      "file": "uncategorized/ha-noi-day-con-phan-biet-dung-sai-26-05-2019.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 393
+    },
+    {
+      "file": "uncategorized/hanh-phuc-la-co-that.md",
+      "reason": "outdated (max year: 2020)",
+      "max_year": 2020,
+      "words": 891
+    },
+    {
+      "file": "uncategorized/hanh-trinh-chinh-ban-la-bac-si.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 452
+    },
+    {
+      "file": "uncategorized/hanh-trinh-chuyen-hoa-cuoc-doi-hai-long-31-tuoi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1444
+    },
+    {
+      "file": "uncategorized/hanh-trinh-thuan-hoa-cai-toi-tu-tam-thuong-den-phi-thuong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 519
+    },
+    {
+      "file": "uncategorized/hanh-trinh-van-hoa-doc-vung-cao-2022-2023.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1895
+    },
+    {
+      "file": "uncategorized/hay-de-tam-hon-thay-doi-cuoc-doi-ban.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 545
+    },
+    {
+      "file": "uncategorized/hcm-danh-thuc-y-nghia-cuoc-doi-lan-dau-tien-ra-mat-tai-viet-nam.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 530
+    },
+    {
+      "file": "uncategorized/hcm-gia-tri-song-trong-kinh-doanh-cty-bao-viet-tp-hcm-k1-11-12-05-2019.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 407
+    },
+    {
+      "file": "uncategorized/hen-ho.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1678
+    },
+    {
+      "file": "uncategorized/hien-mau-nhan-dao-cho-di-la-con-mai.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 411
+    },
+    {
+      "file": "uncategorized/hoi-ngo-tet-tu-te-2021.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 770
+    },
+    {
+      "file": "uncategorized/hoidap-anpham.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 5261
+    },
+    {
+      "file": "uncategorized/hoidap-khoahoc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1911
+    },
+    {
+      "file": "uncategorized/hon-nhan-phuong-tien-hieu-qua-nhat-de-hoc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1078
+    },
+    {
+      "file": "uncategorized/huong-dan-dang-ky.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 311
+    },
+    {
+      "file": "uncategorized/khan-tam-hoan-khoa-tuoi-tre-k3.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 221
+    },
+    {
+      "file": "uncategorized/khobauxuyenviet.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2552
+    },
+    {
+      "file": "uncategorized/kichhoattambao.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 2001
+    },
+    {
+      "file": "uncategorized/kinh-doanh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1501
+    },
+    {
+      "file": "uncategorized/kv3g-hanhtrinh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2374
+    },
+    {
+      "file": "uncategorized/lam-the-nao-de-co-1-trai-tim-vung-chai.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 783
+    },
+    {
+      "file": "uncategorized/lamchu.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 860
+    },
+    {
+      "file": "uncategorized/lamchunoitam.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 783
+    },
+    {
+      "file": "uncategorized/lbvcx-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1070
+    },
+    {
+      "file": "uncategorized/luongtam.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 896
+    },
+    {
+      "file": "uncategorized/meo1h.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1226
+    },
+    {
+      "file": "uncategorized/meotietkiem1h.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1226
+    },
+    {
+      "file": "uncategorized/mo-hinh-tu-quan-thoi-bung-sinh-khi-doanh-nghiep.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 757
+    },
+    {
+      "file": "uncategorized/motngayhanhphuc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1987
+    },
+    {
+      "file": "uncategorized/motngayhanhphuctsh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 925
+    },
+    {
+      "file": "uncategorized/muon-quay-ve-lam-tre-con-co-duoc-khong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 590
+    },
+    {
+      "file": "uncategorized/neu-ta-buong-bo.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 553
+    },
+    {
+      "file": "uncategorized/ngon-gio-binh-an-khi-quan-sat-tam.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1047
+    },
+    {
+      "file": "uncategorized/nhadaotaokns3goc.md",
+      "reason": "high noise (2 patterns)",
+      "max_year": 0,
+      "words": 273
+    },
+    {
+      "file": "uncategorized/nhan-tuong-ung-dung-trong-doi-song-bo-qua-roi-ram-phuc-tap.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 774
+    },
+    {
+      "file": "uncategorized/nhung-con-bao-khong-bao-gio-tat.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 617
+    },
+    {
+      "file": "uncategorized/nhung-su-that-dau-don-ban-phai-nhan-ra-khi-minh-da-lon.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 740
+    },
+    {
+      "file": "uncategorized/nong-cot-cua-doanh-nghiep-manh-ben-vung.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 524
+    },
+    {
+      "file": "uncategorized/phu-nu-hon-nhau-o-tam-chong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 907
+    },
+    {
+      "file": "uncategorized/phu-quoc-gia-tri-cot-loi-trong-doanh-nghiep.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 491
+    },
+    {
+      "file": "uncategorized/pre-order-vskh3.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1665
+    },
+    {
+      "file": "uncategorized/quantri3goc.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1815
+    },
+    {
+      "file": "uncategorized/quatanggiaima.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 1942
+    },
+    {
+      "file": "uncategorized/quy-luat-thanh-cong-su-tap-trung.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 693
+    },
+    {
+      "file": "uncategorized/sangtao-canva-ai.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 694
+    },
+    {
+      "file": "uncategorized/sktn.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1675
+    },
+    {
+      "file": "uncategorized/song-tu-te-voi-minh-va-nguoi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 642
+    },
+    {
+      "file": "uncategorized/su-hap-dan-cua-nha-lanh-dao-biet-lang-nghe.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 496
+    },
+    {
+      "file": "uncategorized/su-lua-chon-dung-dan.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1096
+    },
+    {
+      "file": "uncategorized/suy-nghi-ve-su-binh-yen-hien-tai.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 773
+    },
+    {
+      "file": "uncategorized/ta-chon-luong-thien-khong-phai-vi-ta-mem-yeu.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 625
+    },
+    {
+      "file": "uncategorized/ta-la-ai-trong-cuoc-doi-nay.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 746
+    },
+    {
+      "file": "uncategorized/taacdongcotsong-k5.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1169
+    },
+    {
+      "file": "uncategorized/tacdongcotsong.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1383
+    },
+    {
+      "file": "uncategorized/tai-sao-ban-luon-gap-xui-xeo-buon-phien.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1230
+    },
+    {
+      "file": "uncategorized/taiwan.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1732
+    },
+    {
+      "file": "uncategorized/tam-ban-do-di-den-su-hanh-phuc-cua-tuoi-tre.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 652
+    },
+    {
+      "file": "uncategorized/tang-10-video-cua-thay-tran-viet-quan-ve-gia-tri-cuoc-doi.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 419
+    },
+    {
+      "file": "uncategorized/tang-bo-tranh-cau-noi-cua-vi-nhan.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 275
+    },
+    {
+      "file": "uncategorized/tang-bo-tranh-ren-noi-luc-download-ngay.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 315
+    },
+    {
+      "file": "uncategorized/tang-ebook-nhan-tuong-vo-long.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 342
+    },
+    {
+      "file": "uncategorized/taophuoc.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 280
+    },
+    {
+      "file": "uncategorized/tdcs.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1162
+    },
+    {
+      "file": "uncategorized/tdcsk5.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1128
+    },
+    {
+      "file": "uncategorized/thanhloc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1039
+    },
+    {
+      "file": "uncategorized/thanhnienlapnghiep.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 3123
+    },
+    {
+      "file": "uncategorized/thetulap.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 248
+    },
+    {
+      "file": "uncategorized/thiennguyenttvn.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 2335
+    },
+    {
+      "file": "uncategorized/tho-luc-giac-ve-tinh-yeu-doi-lua.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 797
+    },
+    {
+      "file": "uncategorized/thoihonnhancach.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1692
+    },
+    {
+      "file": "uncategorized/thongtue-nam.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3376
+    },
+    {
+      "file": "uncategorized/thongtue-nu.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 3320
+    },
+    {
+      "file": "uncategorized/thuatquyetdinh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1340
+    },
+    {
+      "file": "uncategorized/thuc-tinh-muc-dich-song.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 4263
+    },
+    {
+      "file": "uncategorized/thucchienx3-ads.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2254
+    },
+    {
+      "file": "uncategorized/thucchienx3.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 2249
+    },
+    {
+      "file": "uncategorized/thucduong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1432
+    },
+    {
+      "file": "uncategorized/thuong-duoc-1-nguoi-kho-thuong.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 816
+    },
+    {
+      "file": "uncategorized/tien-va-dao-duc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 986
+    },
+    {
+      "file": "uncategorized/tieng-chuong-tinh-thuc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 279
+    },
+    {
+      "file": "uncategorized/tim-ve-chinh-ban-than-minh.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 506
+    },
+    {
+      "file": "uncategorized/tinh-yeu-hon-nhan-3-goc.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1579
+    },
+    {
+      "file": "uncategorized/tinhhuongdc.md",
+      "reason": "outdated (max year: 2019)",
+      "max_year": 2019,
+      "words": 928
+    },
+    {
+      "file": "uncategorized/tinhnhue.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1101
+    },
+    {
+      "file": "uncategorized/tinhthuc.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 868
+    },
+    {
+      "file": "uncategorized/tot-cung-cua-noi-dau-va-buoc-ngoat-thay-doi-cuoc-doi-co-gai-tuoi-31.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1453
+    },
+    {
+      "file": "uncategorized/traichienbinh3goc.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 5294
+    },
+    {
+      "file": "uncategorized/traitimngoctrai.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2191
+    },
+    {
+      "file": "uncategorized/trithucdung.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1492
+    },
+    {
+      "file": "uncategorized/trituevungcao2022.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 2981
+    },
+    {
+      "file": "uncategorized/tro-choi-tam-ly-cua-nha-tuyen-dung.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 1266
+    },
+    {
+      "file": "uncategorized/tu-nguyen.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 624
+    },
+    {
+      "file": "uncategorized/tu-quan-thoi-bung-sinh-khi-doanh-nghiep.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 725
+    },
+    {
+      "file": "uncategorized/tuduy.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 802
+    },
+    {
+      "file": "uncategorized/tuoi-tre-dam-me-khat-vong-chinh-phuc-nhung-uoc-mo.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 611
+    },
+    {
+      "file": "uncategorized/tuoi-tre-khong-ap-luc-doi-den-khi-nao.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 748
+    },
+    {
+      "file": "uncategorized/tyhnk6-tranghoctap.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1092
+    },
+    {
+      "file": "uncategorized/van-hoa-doc-viet-nam.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 342
+    },
+    {
+      "file": "uncategorized/ve-dep-cua-su-ran-nut.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 665
+    },
+    {
+      "file": "uncategorized/vi-sao-ta-yeu-nhau-cot-loi-cua-tinh-yeu-la-gi.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 627
+    },
+    {
+      "file": "uncategorized/videocontent.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 1232
+    },
+    {
+      "file": "uncategorized/viendongthuchanh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 979
+    },
+    {
+      "file": "uncategorized/vietsukieuhung.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1925
+    },
+    {
+      "file": "uncategorized/xay-dung-doi-ngu-2.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 1433
+    },
+    {
+      "file": "uncategorized/xay-dung-mo-hinh-xanh-ngoc-tai-bke.md",
+      "reason": "outdated (max year: 2021)",
+      "max_year": 2021,
+      "words": 598
+    },
+    {
+      "file": "uncategorized/xbbh.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1124
+    },
+    {
+      "file": "uncategorized/yeu-truong-thanh-hon-nhan-hanh-phuc.md",
+      "reason": "outdated (max year: 2022)",
+      "max_year": 2022,
+      "words": 889
+    },
+    {
+      "file": "uncategorized/yeutruongthanh.md",
+      "reason": "outdated (max year: 2023)",
+      "max_year": 2023,
+      "words": 810
+    },
+    {
+      "file": "uncategorized/yhocviendong.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 1155
+    },
+    {
+      "file": "uncategorized/ytuong.md",
+      "reason": "outdated (max year: 2024)",
+      "max_year": 2024,
+      "words": 646
+    }
+  ]
+}

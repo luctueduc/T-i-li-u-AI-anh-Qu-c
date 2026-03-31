@@ -1,0 +1,496 @@
+{
+  "summary": {
+    "total_files": 542,
+    "too_short": 53,
+    "exact_duplicates": 32,
+    "near_duplicates": 3,
+    "safe_to_remove": 85
+  },
+  "too_short": [
+    {
+      "file": "uncategorized/chuyendoi-video2transcript.md",
+      "words": 1,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/chuyendoi_docx2epub.md",
+      "words": 1,
+      "action": "remove_empty"
+    },
+    {
+      "file": "event/trituevietnam2022.md",
+      "words": 2,
+      "action": "remove_empty"
+    },
+    {
+      "file": "event/trituevietnam2023.md",
+      "words": 2,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/dctnt_buoi1.md",
+      "words": 2,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/3ngayx3.md",
+      "words": 3,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_webinar.md",
+      "words": 3,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/vision.md",
+      "words": 3,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/baocao-ads.md",
+      "words": 4,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/checkin-fail.md",
+      "words": 4,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/checkin-success.md",
+      "words": 4,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/datcomhn.md",
+      "words": 4,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/affiliate.md",
+      "words": 5,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/checkin-recheckin.md",
+      "words": 5,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/hkm-form.md",
+      "words": 5,
+      "action": "remove_empty"
+    },
+    {
+      "file": "course/nhagiaoducchuyenhoa.md",
+      "words": 6,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/renthan.md",
+      "words": 8,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/chuyenhuong.md",
+      "words": 9,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/contact-form.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-ck-teen.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-duc-dai-nhat-nhu-lai.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-duc-gura-bo-cap.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-duc-kurukulle.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-duc-tara.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-thanh-su-long-tho.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/que-tre-thien.md",
+      "words": 11,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_cau-than-chu.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_cau_chuyen_chuyen_hoa.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_cauthanchu.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_loi-tri-an.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_viet-lien-tay.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbt_viet_lien_tay.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/mua1tang1.md",
+      "words": 12,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/gdhp.md",
+      "words": 16,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/thangviet-lendon.md",
+      "words": 18,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/phongcachchame-tt.md",
+      "words": 26,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/3dvc-bt1.md",
+      "words": 29,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/checkin-success-automation.md",
+      "words": 39,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/audio-chth.md",
+      "words": 45,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/ai-youtube.md",
+      "words": 51,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/hoclai-tttt.md",
+      "words": 51,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/ketnoi.md",
+      "words": 55,
+      "action": "remove_empty"
+    },
+    {
+      "file": "about/lichsukivntesst.md",
+      "words": 56,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/cbtzoom.md",
+      "words": 58,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/ho-tro-tu-van-tt3g.md",
+      "words": 64,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/camonthanhnien.md",
+      "words": 69,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/davinci-dinhtunglam.md",
+      "words": 73,
+      "action": "remove_empty"
+    },
+    {
+      "file": "support/hotrokhoahoc.md",
+      "words": 75,
+      "action": "remove_empty"
+    },
+    {
+      "file": "support/hotro-form.md",
+      "words": 81,
+      "action": "remove_empty"
+    },
+    {
+      "file": "course/kinhdich-app.md",
+      "words": 90,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/dtbtpt-tambao.md",
+      "words": 91,
+      "action": "remove_empty"
+    },
+    {
+      "file": "uncategorized/belithanhtoan.md",
+      "words": 92,
+      "action": "remove_empty"
+    },
+    {
+      "file": "support/huongdanghidanh.md",
+      "words": 99,
+      "action": "remove_empty"
+    }
+  ],
+  "exact_duplicates": [
+    {
+      "keep": "about/gioi-thieu-bke.md",
+      "duplicate": "about/gioi-thieu.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "about/hanh-trinh-3-goc.md",
+      "duplicate": "about/hanhtrinh.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "about/kimson.md",
+      "duplicate": "about/lich.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "about/kimson.md",
+      "duplicate": "uncategorized/an-pham.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/chanh-kien-1.md",
+      "duplicate": "uncategorized/chanh-kien-1-2.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/chanh-kien-1.md",
+      "duplicate": "uncategorized/chanhkien1.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/chanh-kien-2.md",
+      "duplicate": "course/chanhkien2.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/chanh-kien-2.md",
+      "duplicate": "course/ck2.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/chanh-kien-3h.md",
+      "duplicate": "course/ck3h.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/day-con-nen-nguoi.md",
+      "duplicate": "course/dcnennguoi.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/daycon3goc.md",
+      "duplicate": "uncategorized/dc3g.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/kinh-dich.md",
+      "duplicate": "course/kinhdich.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/lam-ban-voi-cam-xuc.md",
+      "duplicate": "course/lambanvcx.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/nhan-su-ke-thua.md",
+      "duplicate": "course/nskt.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/nhan-tuong.md",
+      "duplicate": "course/nhantuong.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/song-o-chua-temple-stay.md",
+      "duplicate": "course/songochua.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/team.md",
+      "duplicate": "course/xay-dung-doi-ngu.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "course/tuoi-tre-dam-me.md",
+      "duplicate": "course/tuoitre.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "event/hoikhaiminh.md",
+      "duplicate": "uncategorized/hkm.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "product/loaphapthoai.md",
+      "duplicate": "product/sachgieohat2.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "product/loaphapthoai.md",
+      "duplicate": "uncategorized/sach.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/21-ngay-dong-hanh-chuyen-hoa.md",
+      "duplicate": "uncategorized/21ngaydonghanhchuyenhoa.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/chienbinhtulap.md",
+      "duplicate": "uncategorized/hetulap2024.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/cuocdoi.md",
+      "duplicate": "uncategorized/ditimlesong.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/daihoc.md",
+      "duplicate": "uncategorized/daihocphatgiao.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/daihoc.md",
+      "duplicate": "uncategorized/dh3goc.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/dn6h.md",
+      "duplicate": "uncategorized/tuquan.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/giatrisongtuoiteen.md",
+      "duplicate": "uncategorized/giatrituoiteen.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/gocnhinaq.md",
+      "duplicate": "uncategorized/gocnhinaq1.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/lang-nghe.md",
+      "duplicate": "uncategorized/langnghe.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/taacdongcotsong-k5.md",
+      "duplicate": "uncategorized/tacdongcotsong-k5.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    },
+    {
+      "keep": "uncategorized/xay-dung-doi-ngu-2.md",
+      "duplicate": "uncategorized/xay-dung-doi-ngu-3.md",
+      "similarity": 1.0,
+      "action": "remove_exact_dupe"
+    }
+  ],
+  "near_duplicates": [
+    {
+      "file_a": "course/daycon3g.md",
+      "file_b": "course/daycon3goc.md",
+      "similarity": 0.987,
+      "words_a": 5848,
+      "words_b": 5895,
+      "action": "review_near_dupe"
+    },
+    {
+      "file_a": "course/daycon3goc-noiquy.md",
+      "file_b": "course/daycon3goc-noiquy1.md",
+      "similarity": 0.983,
+      "words_a": 1476,
+      "words_b": 1619,
+      "action": "review_near_dupe"
+    },
+    {
+      "file_a": "about/kimson.md",
+      "file_b": "about/lichsukiensss.md",
+      "similarity": 0.948,
+      "words_a": 651,
+      "words_b": 622,
+      "action": "review_near_dupe"
+    }
+  ]
+}

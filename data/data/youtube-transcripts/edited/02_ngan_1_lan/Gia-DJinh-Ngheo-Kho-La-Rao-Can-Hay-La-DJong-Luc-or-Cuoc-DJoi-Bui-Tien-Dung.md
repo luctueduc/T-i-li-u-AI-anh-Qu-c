@@ -1,0 +1,67 @@
+---
+title: "Gia Đình Nghèo Khó Là Rào Cản Hay Là Động Lực | Cuộc Đời Bùi Tiến Dũng"
+author: "Trần Việt Quân"
+source: "https://www.youtube.com/watch?v=0kYdmlLjqGQ"
+category: "Chánh Kiến"
+topics: ["Tri ân", "Thọ Ân", "Động lực sống", "Giáo dục", "Bùi Tiến Dũng"]
+---
+
+## Thọ Ân và trả ơn trong cuộc đời
+
+Trong cuộc đời này, chúng ta Thọ Ân từ ba mẹ, từ anh em dòng họ. Nhờ có hai dòng họ nội ngoại, nhờ có ba mẹ mình rồi mới có mình. Từ anh em dòng họ, từ ba mẹ sinh chúng ta ra, chúng ta Thọ Ân của họ thì chúng ta phải trả ơn. Chúng ta nhận ân tình từ họ thì chúng ta phải trả ơn.
+
+Người lớn lên một chút thì thầy cô dạy dỗ ta. Trong cái mảng thầy cô này có hai loại: một loại là thầy cô phổ thông, thông thường dạy chúng ta những thứ để sống trong cuộc đời này thôi, chứ không hướng chúng ta đến được những điều thực sự cao đẹp. Những người nào dẫn đường chỉ lối cho chúng ta đi đến những điều thực sự cao đẹp thì trong cuộc đời hay gọi là những bậc Hiền Trí, những bậc Hiền Nhân đời xưa, những bậc minh sư ngày xưa, những bậc vĩ nhân ngày xưa.
+
+Ai mà theo chân được những bậc hiền nhân, theo chân được những vị minh sư này là đếm trên đầu ngón tay, trăm người chỉ được vài người thôi. Ở đây nó phân cấp rất mạnh: một nghìn thầy cô thông thường thì may lắm mới có một bậc thực sự là thầy Hiền Trí.
+
+Rồi chúng ta Thọ Ân từ đất nước, từ cộng đồng nơi mà ta sống. Chúng ta Thọ Ân ở đâu thì chúng ta phải trả ơn ở đấy. Rồi chúng ta Thọ Ân từ thiên nhiên vạn loại: từ nắng, từ gió, từ cỏ, từ cây, từ đất mẹ. Chúng ta hít thở mỗi ngày, cứ vài giây là chúng ta phải hít thở một lần. Cái không khí chúng ta sống này từ đất mẹ mà ra. Bây giờ chúng ta trả ơn đất mẹ không? Thì tất cả những cái này nó trộn lại là chúng ta đang Thọ Ân đấy. Mà đã Thọ Ân, đã nhận ân thì phải tập tri ân, tập trả.
+
+### Lời dạy của các bậc minh sư
+
+Các bậc minh sư, các bậc thánh nhân, vĩ nhân để lại những điều hay lẽ phải thì họ khuyến khích chúng ta tri ân kiểu gì, chúng ta trả ơn kiểu gì? Các bậc tiền nhân nghỉ thì các bạn để ý này: những bậc Hiền Nhân, những bậc minh sư, những bậc Minh Triết này, lời dạy của họ nó bao trùm lên từ mối quan hệ của chính mình, mối quan hệ của gia đình mình, cho đến những mối quan hệ rộng hơn, cho đến cả thiên nhiên vạn loại, đều có lời dạy của họ. Nên người nào biết học từ các bậc minh sư, từ các bậc cổ nhân, từ các bậc thánh nhân từ hàng nghìn năm rồi thì các bạn sẽ thấy nó bao trùm lên hết các lĩnh vực và nó rất sâu về mặt tâm thức.
+
+Lúc này thật sự trống vắng, chông chênh trong tâm của mình đã bị bắt và đây là chiều sâu của thức ăn của Tâm. Nên tại sao bạn Dũng đến năm 21, 22 tuổi, bạn thành công lớn, bạn lại thấy trống vắng, thấy chán, chán cái cuộc sống nó vô vị, mặc dù tiền bạc đủ hết rồi, xây nhà sửa cửa cho bố mẹ hết. Là vì chỗ này thiếu lời dạy của các Hiền Nhân, thiếu lời dạy của Thánh Nhân, thiếu nền tảng của đạo lý. Lúc này nghề nghiệp không giải quyết được đâu, con cá không giải quyết được, con cá dư rồi, cần câu? Nhu cầu đổi mới, nhìn giờ dư cái cần câu rồi.
+
+Lúc này phải bước vào một cái quan trọng hơn là nền tảng của nhân cách tốt, nói nền tảng của chiều sâu tâm thức. Thì chỉ có những bậc minh sư, những bậc dạy đạo lý nó mới đào sâu động được. Cái này Phương Đông của chúng ta rất giỏi, nên chúng ta ngồi trên mỏ vàng mà đôi khi chúng ta quên đấy.
+
+### Cách tri ân tối ưu
+
+Làm thế nào để trả ơn? Làm thế nào để trả ơn cho các bậc tiền bối? Làm thế nào để trả ơn cho các bậc thánh nhân, cho các bậc vĩ nhân? Hãy sống xứng đáng và chia sẻ rộng ra cộng đồng. Từ các bậc thánh nhân, vĩ nhân này, chúng ta học những lời dạy từ các bậc tiền nhân và chúng ta tập sống với nó, tập học, tập hiểu, tập hành với đó để nó ngấm vào máu, nó thành ra thành thịt thì mình thành hành vi, thành thái độ của mình, thành nhận thức của mình. Rồi chúng ta mang lời dạy của Thánh Nhân đó cống hiến ngược lại cho cộng đồng, cống hiến ngược lại cho muôn loài. Ở đây chính là cách tri ân tối ưu nhất.
+
+Chúng ta mua một chiếc xe hơi tặng bố mình đấy cũng là một cái trả ơn, nhưng cách tri ân này nó không khớp, chưa có đủ chiều sâu của cái bậc minh sư vậy. Cách tri ân lớn nhất là chúng ta về giúp ba mẹ của mình có một đời sống tâm thức theo chiều sâu để được an vui, hạnh phúc đến từ bên trong. Cái bên ngoài nó chỉ là một cái tương đối thôi, vừa đủ thôi, biết đủ thôi. Nhưng cái bên trong nó phải có chiều sâu thì ông bà sẽ cả một cuộc đời sống thanh cao, sống rất nhàn mà rất thanh cao. Thì rất ít người biết trao đi cái này. Cái này tôi gọi là tri ân kèm giáo dục.
+
+Nhớ, tri ân kèm giáo dục. Giáo dục cái gì? Giáo dục lời dạy của các bậc minh sư ngày xưa, giáo dục về đạo đức, giáo dục về trí tuệ, giáo dục thể chất, giáo dục về giới, về định, về tuệ. Để rồi từ đó ba mẹ của chúng ta có một cuộc sống bình an và hạnh phúc đến từ bên trong của chính Ba Mẹ mình. Cái này là cái khó nhất đấy, nhưng ai trao cho ba mẹ mình thì người đó là người báo hiếu vô cùng lớn, tri ân vô cùng lớn đấy.
+
+Rồi để tí xíu nữa mình sẽ nói một chút về cái nghiệp này. Bây giờ chắc là hỏi bạn Dũng một chút về vấn đề bạn Dũng Thọ Ân và trả ơn như thế nào.
+
+## Hỏi chuyện bạn Dũng về những ân nghĩa cuộc đời
+
+Với góc nhìn của một bạn còn trẻ mà đã có mong muốn tìm cầu và theo chiều sâu. Có thể là mình mong muốn tìm cầu theo chiều sâu nhưng chưa chắc nó chuyển hóa được mình nhiều, nó mới từ những bước chân đầu tiên trên con đường dặm đi vào chiều sâu của tâm thức thôi. Đã đi vào đạo lý là một con đường vạn dặm, một vài bước chân thua gì đâu. Nhưng đi đúng đường thì chắc chắn đến đích, đi chậm cũng được, phải đi đúng đường. Đã đi đúng đường rồi thì chắc chắn đến đích.
+
+Nên bây giờ nhờ bạn Dũng chia sẻ một chút: bạn Dũng ngày xưa, thử suy ngẫm lại ngày xưa mình đã Thọ Ân những ai? Nhưng ai là đã làm cho Dũng cảm thấy ấn tượng, cảm thấy cuộc đời của mình có những hướng đi, có những dấu ấn mạnh? Nhờ những dấu ấn đó về sau cuộc đời của Dũng được thay đổi. Và đôi khi có những dấu ấn rất là tiêu cực, nhưng về sau mình nhìn lại là vẫn nhờ cái tiêu cực đó mà mình lại trưởng thành được như bây giờ. Nên mình vẫn phải tri ân, không phải tri ân mỗi những người tích cực với mình đâu. Đôi khi cái tiêu cực nó lại trở thành cái cực kỳ quan trọng ra đấy. Anh ngày xưa còn non, mình gọi nó là tiêu cực, nhưng đến khi mình trưởng thành mình lại thấy cái điều tiêu cực đó là một sự khắt khe hợp lý để cho mình trưởng thành.
+
+Thì bây giờ Dũng chia sẻ thêm suy tưởng thêm một chút là ngày xưa. Bây giờ chúng ta Thọ Ân và trả ơn những gì? Liên quan đến những ai? Liên quan đến thầy cô nào? Liên quan đến anh em, ba mẹ? Hoặc là đôi khi chúng ta Thọ Ân từ đồng nghiệp, từ huấn luyện viên, hoặc đơn giản chúng ta Thọ Ân từ một quyển sách, một câu nói trong quyển sách đó. Hoặc một cánh rừng, mình đi vào trong rừng mình nhìn đó rồi mình nhận ra một vấn đề, ồ nó là như thế, rồi mình thay đổi quan điểm sống tốt đẹp lên. Đấy cũng là một sự Thọ Ân từ tự nhiên.
+
+## Dũng chia sẻ về hành trình Thọ Ân
+
+Có lẽ là cái sự Thọ Ân nó sẽ bắt đầu từ ba mẹ. Bởi vì chính bản thân em là quan sát từ ba mẹ, gia đình mình đầu tiên từ bé. Chính vì thế, cái sự khó khăn của gia đình mà em đã được nhìn thấy sự vất vả của cha mẹ, để cố gắng đưa lại cho con những cái gì tốt đẹp nhất. Và những sự vất vả đấy thì bây giờ em vẫn còn nhớ như cái hình ảnh mà em đã phải bươn chải, có một khoảng thời gian lặt nhặt ở sân vườn. Ban đầu thì em thấy điều đấy thật sự là rất xấu hổ về những người xung quanh, xấu hổ với các bạn cùng trang lứa với mình. Nhưng rồi em thấy những đồng tiền mà mẹ nhặt nhạnh đây mà đưa cho mình để học hành, lo cho mình từng bữa cơm, từng miếng thịt để mình có thể trong bữa ăn. Thì dần dần em cảm thấy ra là chính những cái điều mình xấu hổ đấy mà đang nuôi lớn mình, đã nuôi sống mình từng ngày. Thì em bắt đầu hiểu ra được điều đó.
+
+Và rồi rất nhiều điều từ ba của mình nữa, ba cũng làm nông rồi vất vả trầy vai, bởi vì gồng gánh hàng cây số, kéo những cái luôn để kiếm từng đồng. Bây giờ nghĩ lại thì nó rất là nhiều. Có những người thầy, người bạn họ cũng đem đến cho em một bài học và đem đến cho em những điều mà em thật sự cảm thấy biết ơn và tạo cho em những động lực. Ở trong quá khứ em cũng có ghi lại những cái mà mình thấy, khoảng nửa đêm mình có nhớ lại những hình ảnh để em có ghi lại trong nhật ký của mình. Còn bây giờ để kể ra những điều đó thì chắc em chưa thể nghĩ ra được nhiều, nhưng mà mình cái hình ảnh đấy nó là cái điều mà nó tạo cho em có một động lực để mình đừng cố gắng với cái khó khăn của mình, để mình cố gắng sống tốt hơn trong hoàn cảnh dù là hoàn cảnh tệ nhất.
+
+Ở trong các điểm cầu của em, trước kia thời trẻ thì em Thọ Ân từ ba mẹ là chính, rồi một số thầy cô. Nhưng đến khi mình bước chân vào con đường chuyên nghiệp thì mình Thọ Ân những ai? Theo em suy nghĩ rằng, từ lúc 19 tuổi mình bước vào con đường chuyên nghiệp đến giờ là bình Thọ Ân những ai? Những ai đã tạo dấu ấn cho mình và mình học được những gì từ người đó? Có những người mình Thọ Ân nhiều, có những người mình Thọ Ân ít.
+
+Vậy là những người nào Thọ Ân mà tạo dấu ấn cho em có thể kể một vài cái trải nghiệm của em. Có lẽ em sẽ kể từ cái khoảng thời gian từ năm 19 tuổi vừa đấy, là cái bước đầu thành công của em. Và nó sẽ đến từ những người thấy em được gọi vào đội tuyển U19 là nhờ một cái lần là đánh máy sai. Bởi vì người được gọi không phải là em mà là một bạn thủ. Thì để nó may mắn của em, em có nghĩ lại để làm cái sự mà mình được Thọ Ân về điều đó. Và sau đó thì những sự cố gắng của mình và được những người thầy họ nghe nhận, họ để ý đến mình, chọn mình, ghi nhận và em biết ơn vì điều đó.
+
+Những người bạn cũng luôn giúp đỡ bởi vì họ nhìn thấy mình có một hoàn cảnh rất là tệ. Và cũng có những người họ đem đến những điều tiêu cực cho em, nhưng mà lúc đấy có lẽ là cái khát khao mong đổi đời, mong thành công của em nó lớn quá, họ không thể làm tổn thương được cho em bởi với những người đều như thế mà nó vô tình nó lại tạo một động lực rất là lớn để cho em cố gắng để vượt qua. Nhiều khi em cắn răng lại, nhắm mắt rồi mình ứa nước mắt ra, nhìn mờ mình vẫn phải làm, vẫn phải cố gắng, vẫn phải vượt qua chứ không, mình không để chết ở đây được, không để thất bại được. Nhiều khi anh em cứ nghĩ như vậy rồi mọi thứ nó cứ dần trôi đi rồi áp lực trở thành công nó cứ thay đổi liên tục đấy. Em cứ vượt qua rồi cho đến bây giờ nó lại gặp những khó khăn khác mà mình chưa thể nào mà không hiểu được.
+
+Rồi bây giờ cái người mà đánh máy sai là nhờ giáo dục cái kiểu gì không cần biết mà bị đánh máy sai chính tả? Đông Hà? Thế thì em Thọ Ân lần đó vậy. Rồi thì bây giờ mình tri ân người ta như thế nào? Có dự định trả ơn cái kiểu gì không? Tri ân cho người ta một cái quyển sách mà cũng sai chính tả rất nhiều trận?
+
+## Tri ân kèm giáo dục - Cách trả ơn sâu sắc
+
+Ừ, cái đấy thì em, em là em không nghĩ rằng mình sẽ tri ân họ một cái gì đó. Và sau cái có sao em biết câu chuyện đấy thì em đã đến và cảm ơn họ. Bởi vì mình có nhiều, em suy nghĩ rằng mình có nhiều cách để tri ân hơn. Bởi vì nhờ cái đấy mà mình có thành công, mình sẽ tri ân và cống hiến, sống tốt hơn, tri ân thiên nhiên và rất là nhiều thứ mình có thể tri ân được.
+
+Bây giờ người đấy là vẫn còn sống đúng không? Còn trẻ đúng không? Để tôi đề nghị là tri ân kèm giáo dục chuyên người. Người đấy học có con không? Có con, con lớn chưa? Hay vẫn còn đang đi học thôi? Cũng lớn rồi, con lớn à? Còn đi làm hết rồi, hai con đi học. Chắc giờ đang đi học. Đang đi học là được. Mình sẽ tri ân cho họ trả ơn kèm giáo dục. Cảm ơn họ bằng một bộ sách Gieo Hạt Cùng Vĩ Nhân, ăn xong chúng ta tri ân cho họ một bộ loạt pháp thoại 120 bài Hạt Giống Tâm Hồn. Tức là mình tri ân kèm giáo dục cho họ được học lời dạy của các bậc tiền nhân từ hàng nghìn năm rồi, họ hiểu được cái quy luật của cuộc sống, một trong quy luật bao trùm lên là luật nhân quả. Để rồi họ bình an trong cuộc sống, đó là cái chuyện rất lớn đấy.
+
+Nhà này, bữa nào lục lại đi, mình quyết tâm mình trả ơn lại. Bữa trước là tri ân kiểu khác, cảm ơn rồi nó ghi trên kiểu khác. Bây giờ mình trả ơn kiểu khác rồi. Thích cái người mà ngày xưa bắt em tập luyện mà rớt nước mắt, đau khổ trong mũi mình cay mà tao mà tức. Sau vụ này tao về tao phải đặt cho mày một trận đấy đó. Thì cái người đó giờ vẫn đang sống, vẫn khỏe đúng không? Rằng có vợ rồi. Anh có nghĩ cách nào để mình trả ơn cho họ không? Ví dụ mình trả ơn một bộ sách cho là pháp thoại. Mình em những cái răng đấm đấm bốc má, bảo ngày xưa ông đấm tôi rớt nước mắt, bây giờ tôi phải cảm ơn đâu có được không? Em nghĩ là được. Bởi vì nếu mà họ có một cái tâm họ muốn hướng đến cái việc tốt, mình mà trao tặng cái đấy thì thường là giá trị cho họ bạn rồi.
+
+Nếu mà em chưa có kinh nghiệm bạn những cái đó thì ở đây sẽ có đội anh em đi tận cùng tuyệt. Đôi khi mình còn ngại ấy, ngoài sân thì mình rất là giúp mãi, nhưng đôi khi đi tặng quà những cái mình ạ thì ở đây có những anh em là chuyên nghiệp tặng quà kèm giáo dục. Rồi đến mình lôi con họ quê lại chơi, rút thẻ bài nhân quả ra chơi luôn, và nó chơi rất vui. Và khi nó có được cái niềm vui từ cái thẻ nhân quả rồi thì nó không chơi đánh bài tú lơ khơ nữa. Thì cái ngày Tết của chúng ta nó mới dẹp dần được cái vấn nạn đánh bài rồi tiền bạc trong đó. Ừ thì đây cũng là một cách để chúng ta đến tri ân nhưng lại kèm được giáo dục, bảo nha đặc biệt giáo dục của những bậc minh sư, những cái tinh hoa.
